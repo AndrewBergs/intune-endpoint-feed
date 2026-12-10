@@ -1,0 +1,2294 @@
+ <!DOCTYPE html>
+		<html
+			class="layout layout-holy-grail   show-table-of-contents conceptual show-breadcrumb default-focus"
+			lang="en-us"
+			dir="ltr"
+			data-authenticated="false"
+			data-auth-status-determined="false"
+			data-target="docs"
+			x-ms-format-detection="none"
+		>
+			
+		<head>
+			<title>Network endpoints for Microsoft Intune - Microsoft Intune | Microsoft Learn</title>
+			<meta charset="utf-8" />
+			<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+			<meta name="color-scheme" content="light dark" />
+
+			<meta name="description" content="Review endpoints for Intune. This page lists IP addresses and port settings needed for proxy settings in your Intune deployments." />
+			<link rel="canonical" href="https://learn.microsoft.com/en-us/intune/fundamentals/endpoints" /> 
+
+			<!-- Non-customizable open graph and sharing-related metadata -->
+			<meta name="twitter:card" content="summary_large_image" />
+			<meta name="twitter:site" content="@MicrosoftLearn" />
+			<meta property="og:type" content="website" />
+			<meta property="og:image:alt" content="Microsoft Learn" />
+			<meta property="og:image" content="https://learn.microsoft.com/en-us/media/open-graph-image.png" />
+			<!-- Page specific open graph and sharing-related metadata -->
+			<meta property="og:title" content="Network endpoints for Microsoft Intune - Microsoft Intune" />
+			<meta property="og:url" content="https://learn.microsoft.com/en-us/intune/fundamentals/endpoints" />
+			<meta property="og:description" content="Review endpoints for Intune. This page lists IP addresses and port settings needed for proxy settings in your Intune deployments." />
+			<meta name="platform_id" content="4f9c67f4-21b3-74ab-65b4-b8e344c6077b" /> <meta name="scope" content="Intune" />
+			<meta name="locale" content="en-us" />
+			 
+			<meta name="uhfHeaderId" content="MSDocsHeader-Intune" />
+
+			<meta name="page_type" content="conceptual" />
+
+			<!--page specific meta tags-->
+			
+
+			<!-- custom meta tags -->
+			
+		<meta name="author" content="sdeines-msft" />
+	
+		<meta name="ms.author" content="sdeines" />
+	
+		<meta name="breadcrumb_path" content="/intune/breadcrumb/toc.json" />
+	
+		<meta name="feedback_system" content="Standard" />
+	
+		<meta name="ms.service" content="microsoft-intune" />
+	
+		<meta name="ms.collection" content="M365-identity-device-management" />
+	
+		<meta name="ms.subservice" content="fundamentals" />
+	
+		<meta name="ms.date" content="2026-08-21T00:00:00Z" />
+	
+		<meta name="ms.topic" content="reference" />
+	
+		<meta name="ms.reviewer" content="acabello" />
+	
+		<meta name="document_id" content="7892580a-742b-ca19-0498-687d8a3de67d" />
+	
+		<meta name="document_version_independent_id" content="7892580a-742b-ca19-0498-687d8a3de67d" />
+	
+		<meta name="updated_at" content="2026-11-15T23:38:00Z" />
+	
+		<meta name="original_content_git_url" content="https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/endpoints.md" />
+	
+		<meta name="gitcommit" content="https://github.com/MicrosoftDocs/memdocs-pr/blob/2ee883d2c3d43124a09f2086484e093acfb2c9bc/intune/fundamentals/endpoints.md" />
+	
+		<meta name="git_commit_id" content="2ee883d2c3d43124a09f2086484e093acfb2c9bc" />
+	
+		<meta name="site_name" content="Docs" />
+	
+		<meta name="depot_name" content="MSDN.memdocs" />
+	
+		<meta name="schema" content="Conceptual" />
+	
+		<meta name="toc_rel" content="../toc.json" />
+	
+		<meta name="pdf_url_template" content="https://learn.microsoft.com/pdfstore/en-us/MSDN.memdocs/{branchName}{pdfName}" />
+	
+		<meta name="feedback_product_url" content="" />
+	
+		<meta name="feedback_help_link_type" content="" />
+	
+		<meta name="feedback_help_link_url" content="" />
+	
+		<meta name="word_count" content="3470" />
+	
+		<meta name="asset_id" content="fundamentals/endpoints" />
+	
+		<meta name="moniker_range_name" content="" />
+	
+		<meta name="item_type" content="Content" />
+	
+		<meta name="source_path" content="intune/fundamentals/endpoints.md" />
+	
+		<meta name="previous_tlsh_hash" content="9E2C13C2970C4216FFD2690A781BB65F42F8D060FAB07DD814374D1AD1953E366EAA0C7ED64393873226239321D7B80DE282633F917F0281E69199FDD1AC75622ADD37B6F6" />
+	
+		<meta name="github_feedback_content_git_url" content="https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/endpoints.md" />
+	
+		<meta name="markdown_url" content="https://learn.microsoft.com/en-us/intune/fundamentals/endpoints?accept=text/markdown" />
+	 
+		<meta name="cmProducts" content="https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f" data-source="generated" />
+	
+		<meta name="spProducts" content="https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12" data-source="generated" />
+	
+
+			<!-- Apply persisted/system theme before first paint to prevent wrong-theme flash when scripts are deferred. -->
+			<script id="theme-preference">
+				(function () {
+			try {
+				var stored = localStorage.getItem('theme');
+				var theme = /^(light|dark|high-contrast)$/.test(stored)
+					? stored
+					: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+				document.documentElement.classList.add('theme-' + theme);
+			} catch (e) {}
+		})();;
+			</script>
+
+			<script id="atlas-layout-preferences">
+				(function () {
+			try {
+				var state = JSON.parse(localStorage.getItem('atlas-layout-preferences') || '{}');
+				var view = state["docs-layout-persistence"] || {};
+				var excludesKey = "";
+				var blocked = {};
+				if (excludesKey) {
+					var exclusions = JSON.parse(localStorage.getItem('atlas-layout-exclusions') || '{}');
+					if (Object.prototype.hasOwnProperty.call(exclusions, excludesKey)) {
+						var scoped = exclusions[excludesKey];
+						if (scoped) {
+							if (typeof scoped === 'object') blocked = scoped;
+						}
+					}
+				}
+				var html = document.documentElement;
+				for (var c in view) {
+					if (Object.prototype.hasOwnProperty.call(blocked, c)) continue;
+					if (view[c]) html.classList.add(c);
+					else html.classList.remove(c);
+				}
+			} catch (e) {}
+		})();;
+			</script>
+
+			<!-- assets and js globals -->
+			
+			<link rel="stylesheet" href="/static/assets/0.4.03628.8415-b7c663a2/styles/site.css" />
+			
+			<script src="https://wcpstatic.microsoft.com/mscc/lib/v2/wcp-consent.js"></script>
+			<!-- Keep this URL in sync with oneDSScriptSelector in instrumentation/one-ds.ts. -->
+			<script async src="https://js.monitor.azure.com/scripts/c/ms.jsll-4.min.js"></script>
+
+			<!-- msdocs global object -->
+			<script id="msdocs-script">
+		var msDocs = {
+  "environment": {
+    "accessLevel": "online",
+    "azurePortalHostname": "portal.azure.com",
+    "reviewFeatures": false,
+    "supportLevel": "production",
+    "systemContent": true,
+    "siteName": "learn",
+    "legacyHosting": false
+  },
+  "data": {
+    "contentLocale": "en-us",
+    "contentDir": "ltr",
+    "userLocale": "en-us",
+    "userDir": "ltr",
+    "pageTemplate": "Conceptual",
+    "layoutStateStorageKey": "docs-layout-persistence",
+    "brand": "Microsoft Intune",
+    "context": {},
+    "standardFeedback": true,
+    "showFeedbackReport": false,
+    "feedbackHelpLinkType": "",
+    "feedbackHelpLinkUrl": "",
+    "feedbackSystem": "Standard",
+    "feedbackGitHubRepo": "",
+    "feedbackProductUrl": "",
+    "extendBreadcrumb": false,
+    "isEditDisplayable": false,
+    "isPrivateUnauthorized": false,
+    "hideViewSource": false,
+    "isPermissioned": false,
+    "hasRecommendations": false
+  },
+  "functions": {}
+};;
+	</script>
+
+			<!-- base scripts, msdocs global should be before this -->
+			<script
+				src="/static/assets/0.4.03628.8415-b7c663a2/scripts/en-us/index-docs.js"
+				async
+			></script>
+			
+
+			<!-- json-ld -->
+			
+		<script >bazadebezolkohpepadr="1081580561"</script><script type="text/javascript" src="https://learn.microsoft.com/akam/13/40779f13"  defer></script></head>
+	
+			<body
+				id="body"
+				data-bi-name="body"
+				class="layout-body "
+				lang="en-us"
+				dir="ltr"
+			>
+				<header class="layout-body-header background-color-body-medium">
+		<div class="header-holder has-default-focus">
+			
+		<a
+			href="#main"
+			
+			style="z-index: 1070"
+			class="outline-color-text visually-hidden-until-focused position-fixed inner-focus focus-visible top-0 left-0 right-0 padding-xs text-align-center background-color-body"
+			
+		>
+			Skip to main content
+		</a>
+	
+		<a
+			href="#"
+			data-skip-to-ask-learn
+			style="z-index: 1070"
+			class="outline-color-text visually-hidden-until-focused position-fixed inner-focus focus-visible top-0 left-0 right-0 padding-xs text-align-center background-color-body"
+			hidden
+		>
+			Skip to Ask Learn chat experience
+		</a>
+	
+
+			<div hidden id="cookie-consent-holder" data-test-id="cookie-consent-container"></div>
+			<!-- Unsupported browser warning -->
+			<div
+				id="unsupported-browser"
+				style="background-color: white; color: black; padding: 16px; border-bottom: 1px solid grey;"
+				hidden
+			>
+				<div style="max-width: 800px; margin: 0 auto;">
+					<p style="font-size: 24px">This browser is no longer supported.</p>
+					<p style="font-size: 16px; margin-top: 16px;">
+						Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support.
+					</p>
+					<div style="margin-top: 12px;">
+						<a
+							href="https://go.microsoft.com/fwlink/p/?LinkID=2092881 "
+							style="background-color: #0078d4; border: 1px solid #0078d4; color: white; padding: 6px 12px; border-radius: 2px; display: inline-block;"
+						>
+							Download Microsoft Edge
+						</a>
+						<a
+							href="https://learn.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge"
+							style="background-color: white; padding: 6px 12px; border: 1px solid #505050; color: #171717; border-radius: 2px; display: inline-block;"
+						>
+							More info about Internet Explorer and Microsoft Edge
+						</a>
+					</div>
+				</div>
+			</div>
+			<!-- site header -->
+			<div
+				id="ms--site-header"
+				data-test-id="site-header-wrapper"
+				itemscope="itemscope"
+				itemtype="http://schema.org/Organization"
+			>
+				<div
+					id="ms--mobile-nav"
+					class="site-header display-none-tablet padding-inline-none gap-none"
+					data-bi-name="mobile-header"
+					data-test-id="mobile-header"
+				></div>
+				<div
+					id="ms--primary-nav"
+					class="site-header display-none display-flex-tablet"
+					data-bi-name="L1-header"
+					data-test-id="primary-header"
+				></div>
+				<div
+					id="ms--secondary-nav"
+					class="site-header display-none display-flex-tablet"
+					data-bi-name="L2-header"
+					data-test-id="secondary-header"
+					
+				></div>
+			</div>
+			
+		<!-- banner -->
+		<div data-banner>
+			<div id="disclaimer-holder"></div>
+			
+		</div>
+		<!-- banner end -->
+	
+		</div>
+	</header>
+				 <section
+					id="layout-body-menu"
+					class="layout-body-menu border-right display-flex background-color-body-medium"
+					data-bi-name="menu"
+			  >
+					
+		<div
+			id="left-container"
+			class="left-container display-none padding-none display-block-tablet width-full display-none-until-layout-restored"
+			data-toc-container="true"
+		>
+			<div
+				id="ms--toc-content"
+				class="padding-left-sm padding-right-none padding-bottom-sm height-full"
+			>
+				<nav
+					id="affixed-left-container"
+					class="margin-top-xxs-tablet position-sticky display-flex flex-direction-column width-full"
+					aria-label="Primary"
+					data-bi-name="left-toc"
+					role="navigation"
+				>
+					<div
+						id="ms--collapsible-toc-header"
+						class="display-flex flex-direction-row-reverse justify-content-center align-items-center margin-bottom-xxs margin-right-xxs"
+					>
+						<button
+							type="button"
+							class="button button-clear button-sm inner-focus"
+							data-collapsible-toc-toggle
+							aria-expanded="true"
+							hidden
+							aria-controls="ms--toc-content"
+							aria-label="Table of contents"
+						>
+							<span class="icon icon-mirrored-rtl" aria-hidden="true">
+								<span
+									class="docon docon-panel-left-contract display-none-layout-menu-collapsed"
+								></span>
+								<span
+									class="docon docon-panel-left-expand display-none display-inline-layout-menu-collapsed"
+								></span>
+							</span>
+						</button>
+						<div
+							id="ms--collapsible-toc-moniker-slot"
+							class="flex-grow-1 display-none-layout-menu-collapsed"
+						></div>
+					</div>
+				</nav>
+			</div>
+		</div>
+	
+			  </section>
+
+				<main
+					id="main"
+					role="main"
+					class="layout-body-main "
+					data-bi-name="content"
+					lang="en-us"
+					dir="ltr"
+				>
+					
+			<div
+		id="ms--content-header"
+		class="content-header default-focus border-bottom-none"
+		data-bi-name="content-header"
+	>
+		<div class="content-header-controls margin-xxs margin-inline-sm-tablet">
+			<button
+				type="button"
+				class="contents-button button button-sm margin-right-xxs"
+				data-bi-name="contents-expand"
+				aria-haspopup="true"
+				data-contents-button
+			>
+				<span class="icon" aria-hidden="true"><span class="docon docon-menu"></span></span>
+				<span class="contents-expand-title"> Table of contents </span>
+			</button>
+			<button
+				type="button"
+				class="ap-collapse-behavior ap-expanded button button-sm"
+				data-bi-name="ap-collapse"
+				aria-controls="action-panel"
+			>
+				<span class="icon" aria-hidden="true"><span class="docon docon-exit-mode"></span></span>
+				<span>Exit editor mode</span>
+			</button>
+		</div>
+	</div> 
+		<div
+			id="action-panel"
+			role="region"
+			aria-label="Action Panel"
+			class="action-panel"
+			tabindex="-1"
+		></div>
+	
+			<div
+				data-main-column
+				class="reading-width margin-inline-auto layout-padding padding-top-none padding-top-sm-tablet padding-bottom-sm"
+			>
+				<div>
+					
+		<div id="article-header" class="background-color-body margin-bottom-xs display-none-print">
+			<div class="display-flex align-items-center justify-content-space-between">
+				
+		<details
+			id="article-header-breadcrumbs-overflow-popover"
+			class="popover popover-left"
+			data-for="article-header-breadcrumbs"
+		>
+			<summary
+				class="button button-clear button-primary button-sm inner-focus"
+				aria-label="All breadcrumbs"
+			>
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-more"></span>
+				</span>
+			</summary>
+			<div id="article-header-breadcrumbs-overflow" class="popover-content"></div>
+		</details>
+
+		<bread-crumbs
+			id="article-header-breadcrumbs"
+			role="group"
+			aria-label="Breadcrumbs"
+			data-test-id="article-header-breadcrumbs"
+			class="overflow-hidden flex-grow-1 margin-right-sm margin-right-md-tablet margin-right-lg-desktop margin-left-negative-xxs padding-left-xxs"
+		></bread-crumbs>
+	 
+		<div
+			id="article-header-page-actions"
+			class="opacity-none margin-left-auto display-flex flex-wrap-no-wrap align-items-stretch"
+		>
+			
+		<button
+			class="button button-sm border-none inner-focus display-none-tablet flex-shrink-0 "
+			data-bi-name="ask-learn-assistant-entry"
+			data-test-id="ask-learn-assistant-modal-entry-mobile"
+			data-ask-learn-modal-entry
+			
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-label="Ask Learn"
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+		</button>
+		<button
+			class="button button-sm display-none display-inline-flex-tablet display-none-desktop flex-shrink-0 margin-right-xxs border-color-ask-learn "
+			data-bi-name="ask-learn-assistant-entry"
+			
+			data-test-id="ask-learn-assistant-modal-entry-tablet"
+			data-ask-learn-modal-entry
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+		<button
+			class="button button-sm display-none flex-shrink-0 display-inline-flex-desktop margin-right-xxs border-color-ask-learn "
+			data-bi-name="ask-learn-assistant-entry"
+			
+			data-test-id="ask-learn-assistant-flyout-entry"
+			data-ask-learn-flyout-entry
+			data-flyout-button="toggle"
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-controls="ask-learn-flyout"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+	 
+
+			<details class="popover popover-right" id="article-header-page-actions-overflow">
+				<summary
+					class="justify-content-flex-start button button-clear button-sm button-primary inner-focus"
+					aria-label="More actions"
+					aria-expanded="false"
+					title="More actions"
+				>
+					<span class="icon" aria-hidden="true">
+						<span class="docon docon-more-vertical"></span>
+					</span>
+				</summary>
+				<div class="popover-content">
+					
+		<button
+			type="button"
+			id="ms--focus-mode-button"
+			data-focus-mode
+			data-bi-name="focus-mode-entry"
+			data-page-action-item="overflow-all"
+			data-popover-close
+			class="button button-clear button-sm button-block justify-content-flex-start text-align-left inner-focus display-none display-inline-flex-tablet"
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-glasses"></span>
+			</span>
+			<span>Reading mode</span>
+		</button>
+	 
+		<button
+			data-page-action-item="overflow-mobile"
+			type="button"
+			class="display-block-layout-menu-collapsed button-block button-sm inner-focus button button-clear display-none-tablet justify-content-flex-start text-align-left"
+			data-bi-name="contents-expand"
+			data-contents-button
+			data-popover-close
+		>
+			<span class="icon" aria-hidden="true"
+				><span class="docon docon-editor-list-bullet"></span
+			></span>
+			<span class="contents-expand-title">Table of contents</span>
+		</button>
+	 
+		<a
+			id="lang-link-overflow"
+			class="button-sm inner-focus button button-clear button-block justify-content-flex-start text-align-left"
+			data-bi-name="language-toggle"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			data-read-in-link
+			href="#"
+			hidden
+		>
+			<span class="icon" aria-hidden="true" data-read-in-link-icon>
+				<span class="docon docon-locale-globe"></span>
+			</span>
+			<span data-read-in-link-text>Read in English</span>
+		</a>
+	
+					
+		<button
+			type="button"
+			class="collection button button-clear button-sm button-block justify-content-flex-start text-align-left inner-focus"
+			data-list-type="collection"
+			data-bi-name="collection"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			data-popover-close
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-circle-addition"></span>
+			</span>
+			<span class="collection-status">Add</span>
+		</button>
+	 
+		<button
+			type="button"
+			class="collection button button-block button-clear button-sm justify-content-flex-start text-align-left inner-focus"
+			data-list-type="plan"
+			data-bi-name="plan"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			data-popover-close
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-circle-addition"></span>
+			</span>
+			<span class="plan-status">Add to Plans</span>
+		</button>
+	 
+					
+		<a
+			data-contenteditbtn
+			class="button button-clear button-block button-sm inner-focus justify-content-flex-start text-align-left text-decoration-none"
+			data-bi-name="edit"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			hidden
+			href="https://github.com/MicrosoftDocs/memdocs/blob/main/intune/fundamentals/endpoints.md"
+			data-original_content_git_url="https://github.com/MicrosoftDocs/memdocs-pr/blob/live/intune/fundamentals/endpoints.md"
+			data-original_content_git_url_template="{repo}/blob/{branch}/intune/fundamentals/endpoints.md"
+			data-pr_repo=""
+			data-pr_branch=""
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-edit-outline"></span>
+			</span>
+			<span>Edit</span>
+		</a>
+	  
+		<hr class="margin-block-xxs" />
+		
+				<button
+					class="button button-block button-clear button-sm justify-content-flex-start text-align-left inner-focus"
+					type="button"
+					data-bi-name="copy-markdown"
+					data-page-action-item="overflow-all"
+					data-copy-markdown
+					data-copy-state="idle"
+					data-check-hidden="true"
+				>
+					<span class="icon color-primary" aria-hidden="true">
+						<span data-show-when="idle" class="docon docon-code-lang"></span>
+						<span data-show-when="loading" class="loader" hidden></span>
+						<span data-show-when="success" class="docon docon-check-mark" hidden></span>
+					</span>
+					<span>Copy Markdown</span>
+				</button>
+		   
+				<button
+					class="button button-block button-clear button-sm justify-content-flex-start text-align-left inner-focus"
+					type="button"
+					data-bi-name="print"
+					data-page-action-item="overflow-all"
+					data-popover-close
+					data-print-page
+					data-check-hidden="true"
+				>
+					<span class="icon color-primary" aria-hidden="true">
+						<span class="docon docon-print"></span>
+					</span>
+					<span>Print</span>
+				</button>
+		  
+	
+				</div>
+			</details>
+		</div>
+	
+			</div>
+		</div>
+	  
+		<!-- privateUnauthorizedTemplate is hidden by default -->
+		<div unauthorized-private-section data-bi-name="permission-content-unauthorized-private" hidden>
+			<hr class="hr margin-top-xs margin-bottom-sm" />
+			<div class="notification notification-info">
+				<div class="notification-content">
+					<p class="margin-top-none notification-title">
+						<span class="icon" aria-hidden="true"
+							><span class="docon docon-exclamation-circle-solid"></span
+						></span>
+						<span>Note</span>
+					</p>
+					<p class="margin-top-none authentication-determined not-authenticated">
+						Access to this page requires authorization. You can try <a class="docs-sign-in" href="#" data-bi-name="permission-content-sign-in">signing in</a> or <a  class="docs-change-directory" data-bi-name="permisson-content-change-directory">changing directories</a>.
+					</p>
+					<p class="margin-top-none authentication-determined authenticated">
+						Access to this page requires authorization. You can try <a class="docs-change-directory" data-bi-name="permisson-content-change-directory">changing directories</a>.
+					</p>
+				</div>
+			</div>
+		</div>
+	
+					<div class="content"><h1 id="network-endpoints-for-microsoft-intune">Network endpoints for Microsoft Intune</h1></div>
+					
+		<div
+			id="article-metadata"
+			data-bi-name="article-metadata"
+			data-test-id="article-metadata"
+			class="page-metadata-container display-flex gap-xxs justify-content-space-between align-items-center flex-wrap-wrap"
+		>
+			 
+				<div
+					id="user-feedback"
+					class="margin-block-xxs display-none display-none-print"
+					hidden
+					data-hide-on-archived
+				>
+					
+		<button
+			id="user-feedback-button"
+			data-test-id="conceptual-feedback-button"
+			class="button button-sm button-clear button-primary display-none"
+			type="button"
+			data-bi-name="user-feedback-button"
+			data-user-feedback-button
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-like"></span>
+			</span>
+			<span>Feedback</span>
+		</button>
+	
+				</div>
+		  
+		</div>
+	 
+		<div data-id="ai-summary" class="display-none-print">
+			<div id="ms--ai-summary-cta" class="margin-top-xs display-flex align-items-center">
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-sparkle-fill gradient-text-vivid"></span>
+				</span>
+				<button
+					id="ms--ai-summary"
+					type="button"
+					class="tag tag-sm tag-suggestion margin-left-xxs"
+					data-test-id="ai-summary-cta"
+					data-bi-name="ai-summary-cta"
+					data-an="ai-summary"
+				>
+					<span class="ai-summary-cta-text">
+						Summarize this article for me
+					</span>
+				</button>
+			</div>
+			<!-- Slot where the client will render the summary card after the user clicks the CTA -->
+			<div id="ms--ai-summary-header" class="margin-top-xs"></div>
+		</div>
+	 
+		<nav
+			id="center-doc-outline"
+			class="doc-outline display-none-desktop display-none-print margin-bottom-sm"
+			data-bi-name="intopic toc"
+			aria-label="In this article"
+		>
+			<h2 id="ms--in-this-article" class="title is-6 margin-block-xs">
+				In this article
+			</h2>
+		</nav>
+	 <div class="content"><p>This article lists IP addresses and port settings needed for proxy settings in your Microsoft Intune deployments. A consolidated list is at the end of this page.  <a href="#consolidated-endpoint-list" data-linktype="self-bookmark">Consolidated endpoint list</a></p>
+<div class="CAUTION">
+<p>Caution</p>
+<p>The previously available PowerShell scripts for retrieving Microsoft Intune endpoint IP addresses and FQDNs no longer return accurate data from the Office 365 Endpoint service. Instead, use the consolidated list provided in this article. Using the original scripts or endpoint lists from the Office 365 Endpoint service is insufficient and may lead to incorrect configurations.</p>
+</div>
+<p>As a cloud-only service, Intune doesn't require an on-premises infrastructure such as servers or gateways.</p>
+<h2 id="access-for-managed-devices">Access for managed devices</h2>
+<p>To manage devices behind firewalls and proxy servers, you must enable communication for Intune.</p>
+<div class="NOTE">
+<p>Note</p>
+<p>The information in this section also applies to the <a href="certificates/connector/prerequisites" data-linktype="relative-path">Microsoft Intune Certificate Connector</a>. The connector has the same network requirements as managed devices.</p>
+</div>
+<ul>
+<li><p>The endpoints in this article allow access to the ports identified in the following tables.</p>
+</li>
+<li><p>For some tasks, Intune requires unauthenticated proxy server access to manage.microsoft.com, and graph.microsoft.com.</p>
+<div class="NOTE">
+<p>Note</p>
+<p>SSL traffic inspection isn't supported for '*.manage.microsoft.com', '*.dm.microsoft.com', or the <a href="#migrating-device-health-attestation-compliance-policies-to-microsoft-azure-attestation" data-linktype="self-bookmark">Device Health Attestation (DHA) endpoints listed in the compliance section</a>.</p>
+</div>
+</li>
+</ul>
+<p>You can modify proxy server settings on individual client computers. You can also use Group Policy settings to change settings for all client computers located behind a specified proxy server.</p>
+<p>Managed devices require configurations that let <strong>All Users</strong> access services through firewalls.</p>
+<h2 id="endpoints">Endpoints</h2>
+<p>You also need FQDNs that are covered as part of Microsoft 365 Requirements. For reference, the following tables show the service they're tied to, and the list of URLs returned.</p>
+<p>The data columns shown in the tables are:</p>
+<ul>
+<li><p><strong>ID</strong>: The ID number of the row, also known as an endpoint set. This ID is the same as is returned by the web service for the endpoint set.</p>
+</li>
+<li><p><strong>Category</strong>: Shows whether the endpoint set is categorized as <strong>Optimize</strong>, <strong>Allow</strong>, or <strong>Default</strong>. This column also lists which endpoint sets are required to have network connectivity. For endpoint sets that aren't required to have network connectivity, we provide notes in this field to indicate what functionality would be missing if the endpoint set is blocked. If you're excluding an entire service area, the endpoint sets listed as required don't require connectivity.</p>
+<p>You can read about these categories and guidance for their management in <a href="/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles?#new-office-365-endpoint-categories" data-linktype="absolute-path">New Microsoft 365 endpoint categories</a>.</p>
+</li>
+<li><p><strong>ER</strong>: This is Yes/True if the endpoint set is supported over Azure ExpressRoute with Microsoft 365 route prefixes. The BGP community that includes the route prefixes shown aligns with the service area listed. When ER is No / False, then ExpressRoute isn't supported for this endpoint set.</p>
+</li>
+<li><p><strong>Addresses</strong>: Lists the FQDNs or wildcard domain names and IP address ranges for the endpoint set. Be aware that an IP address range is in CIDR format and might include many individual IP addresses in the specified network.</p>
+</li>
+<li><p><strong>Ports</strong>: Lists the TCP or UDP ports that are combined with listed IP addresses to form the network endpoint. You might notice some duplication in IP address ranges where there are different ports listed.</p>
+</li>
+</ul>
+<h3 id="intune-core-service">Intune core service</h3>
+<div class="NOTE">
+<p>Note</p>
+<p>If the firewall that you're using allows you to create firewall rules using a domain name, then use the <code>*.manage.microsoft.com</code> and <code>manage.microsoft.com</code> domain. However, if the firewall provider that you're using, doesn't allow you to create a firewall rule using a domain name, we recommend that you use the approved list of all subnets in this section.</p>
+</div>
+<div class="NOTE">
+<p>Note</p>
+<p>Intune endpoints also use <em>Azure Front Door</em> for communicating with the Intune service. The IP ranges for Intune (part of Microsoft Security) are added to the following table.  Intune specific endpoints are referenced in the JSON file by the name <code>AzureFrontDoor.MicrosoftSecurity</code>. Refer to the Azure Front Door and Service Tags documentation for the complete list of all services that utilize Azure Front Door and instructions for using the JSON file. <a href="https://www.microsoft.com/download/details.aspx?id=56519" data-linktype="external">Azure Front Door IP Ranges and Service Tags</a></p>
+</div>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Desc</th>
+<th>Category</th>
+<th>ER</th>
+<th>Addresses</th>
+<th>Ports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>163</td>
+<td>Intune client and host service</td>
+<td>Allow<br>Required</td>
+<td>False</td>
+<td><code>*.manage.microsoft.com</code><br><code>manage.microsoft.com</code><br><code>*.dm.microsoft.com</code><br><code>EnterpriseEnrollment.manage.microsoft.com</code><br><code>104.46.162.96/27, 13.67.13.176/28, 13.67.15.128/27, 13.69.231.128/28, 13.69.67.224/28, 13.70.78.128/28, 13.70.79.128/27, 13.74.111.192/27, 13.77.53.176/28, 13.86.221.176/28,13.89.174.240/28, 13.89.175.192/28, 20.189.229.0/25, 20.191.167.0/25, 20.37.153.0/24, 20.37.192.128/25, 20.38.81.0/24, 20.41.1.0/24, 20.42.1.0/24, 20.42.130.0/24, 20.42.224.128/25, 20.43.129.0/24, 20.44.19.224/27, 40.119.8.128/25, 40.67.121.224/27, 40.70.151.32/28, 40.71.14.96/28, 40.74.25.0/24, 40.78.245.240/28, 40.78.247.128/27, 40.79.197.64/27, 40.79.197.96/28, 40.80.180.208/28, 40.80.180.224/27, 40.80.184.128/25, 40.82.248.224/28, 40.82.249.128/25, 52.150.137.0/25, 52.162.111.96/28, 52.168.116.128/27, 52.182.141.192/27, 52.236.189.96/27, 52.240.244.160/27, 20.204.193.12/30, 20.204.193.10/31, 20.192.174.216/29, 20.192.159.40/29, 104.208.197.64/27, 172.160.217.160/27, 172.201.237.160/27, 172.202.86.192/27, 172.205.63.0/25, 172.212.214.0/25, 172.215.131.0/27, 20.168.189.128/27, 20.199.207.192/28, 20.204.194.128/31, 20.208.149.192/27, 20.208.157.128/27, 20.214.131.176/29, 20.43.129.0/24, 20.91.147.72/29, 4.145.74.224/27, 4.150.254.64/27, 4.154.145.224/27, 4.200.254.32/27, 4.207.244.0/27, 4.213.25.64/27, 4.213.86.128/25, 4.216.205.32/27, 4.237.143.128/25, 40.84.70.128/25, 48.218.252.128/25, 57.151.0.192/27, 57.153.235.0/25, 57.154.140.128/25, 57.154.195.0/25, 57.155.45.128/25, 68.218.134.96/27, 74.224.214.64/27, 74.242.35.0/25, 172.208.170.0/25, 74.241.231.0/25, 74.242.184.128/25</code><br><br><code>Azure Front Door Endpoints:</code><br><code> 13.107.219.0/24, 13.107.227.0/24, 13.107.228.0/23, 150.171.97.0/24, 2620:1ec:40::/48, 2620:1ec:49::/48, 2620:1ec:4a::/47</code></td>
+<td><strong>TCP:</strong> 80, 443</td>
+</tr>
+<tr>
+<td>172</td>
+<td>MDM Delivery Optimization</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>*.do.dsp.mp.microsoft.com</code><br> <code>*.dl.delivery.mp.microsoft.com</code><br></td>
+<td><strong>TCP:</strong> 80, 443</td>
+</tr>
+<tr>
+<td>170</td>
+<td>MEM - Win32Apps</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>mmcswdc01.blob.core.windows.net</code><br><code>mmcswdc02.blob.core.windows.net</code><br><code>swda01-mscdn.manage.microsoft.com</code><br><code>swda02-mscdn.manage.microsoft.com</code><br><code>swdb01-mscdn.manage.microsoft.com</code><br><code>swdb02-mscdn.manage.microsoft.com</code><br><code>swdc01-mscdn.manage.microsoft.com</code><br><code>swdc02-mscdn.manage.microsoft&lt;.com</code><br><code>swdd01-mscdn.manage.microsoft.com</code><br><code>swdd02-mscdn.manage.microsoft.com</code><br><code>swdin01-mscdn.manage.microsoft.com</code><br><code>swdin02-mscdn.manage.microsoft.com</code><br><code>aam-content-cdn.manage.microsoft.com</code>(this endpoint is only for Enterprise App Catalog apps)</td>
+<td><strong>TCP:</strong> 80, 443</td>
+</tr>
+<tr>
+<td>97</td>
+<td>Consumer Outlook.com, OneDrive, Device authentication, and Microsoft account</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>account.live.com</code><br><code>login.live.com</code><br></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+<tr>
+<td>190</td>
+<td>Endpoint discovery</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>go.microsoft.com</code></td>
+<td><strong>TCP:</strong> 80, 443</td>
+</tr>
+<tr>
+<td>189</td>
+<td>Dependency - Feature Deployment</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>config.edge.skype.com</code><br><code>ecs.office.com</code><br></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+<tr>
+<td>192</td>
+<td>Organizational messages</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>fd.api.orgmsg.microsoft.com</code><br><code>ris.prod.api.personalization.ideas.microsoft.com</code><br>`</td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+</tbody>
+</table>
+<h3 id="authentication-dependencies">Authentication dependencies</h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Desc</th>
+<th>Category</th>
+<th>ER</th>
+<th>Addresses</th>
+<th>Ports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>56</td>
+<td>Authentication and Identity, includes Microsoft Entra ID and Entra ID related services.</td>
+<td>Allow<br>Required</td>
+<td>True</td>
+<td><code>login.microsoftonline.com</code><br><code>graph.windows.net</code></td>
+<td><strong>TCP:</strong> 80, 443</td>
+</tr>
+<tr>
+<td>150</td>
+<td>Office Customization Service provides Office 365 ProPlus deployment configuration, application settings, and cloud based policy management.</td>
+<td>Default</td>
+<td>False</td>
+<td><code>*.officeconfig.msocdn.com</code><br><code>config.office.com</code></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+<tr>
+<td>59</td>
+<td>Identity supporting services &amp; CDNs.</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>enterpriseregistration.windows.net</code><br><code>certauth.enterpriseregistration.windows.net</code></td>
+<td><strong>TCP:</strong> 80, 443</td>
+</tr>
+</tbody>
+</table>
+<p>For more information, go to <a href="https://support.office.com/article/Office-365-URLs-and-IP-address-ranges-8548a211-3fe7-47cb-abb1-355ea5aa88a2" data-linktype="external">Office 365 URLs and IP address ranges</a>.</p>
+<h3 id="intune-dependencies">Intune dependencies</h3>
+<p>In this section, the following tables list the Intune dependencies and the ports and services that the Intune client accesses.</p>
+<ul>
+<li><a href="#windows-push-notification-services-wns-dependencies" data-linktype="self-bookmark">Windows Push Notification Services dependencies</a></li>
+<li><a href="#delivery-optimization-dependencies" data-linktype="self-bookmark">Delivery optimization dependencies</a></li>
+<li><a href="#apple-dependencies" data-linktype="self-bookmark">Apple dependencies</a></li>
+<li><a href="#android-aosp-dependencies" data-linktype="self-bookmark">Android AOSP dependencies</a></li>
+</ul>
+<h4 id="android-enterprise-dependencies">Android Enterprise dependencies</h4>
+<p><strong>Google Android Enterprise</strong> - Google provides documentation of required network ports and destination host names in the <a href="https://support.google.com/work/android/answer/10513641?hl=en" data-linktype="external">Android Enterprise Help Center</a>.</p>
+<p><strong>Android push notification</strong> - Intune uses Google Firebase Cloud Messaging (FCM) for push notification to trigger device actions and check-ins. Both Android Device Administrator and Android Enterprise require this. For information on FCM network requirements, see Google's <a href="https://firebase.google.com/docs/cloud-messaging/" data-linktype="external">FCM ports and your firewall</a>.</p>
+<h4 id="android-aosp-dependencies">Android AOSP dependencies</h4>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Desc</th>
+<th>Category</th>
+<th>ER</th>
+<th>Addresses</th>
+<th>Ports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>179</td>
+<td>MEM - Android AOSP Dependency</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>intunecdnpeasd.manage.microsoft.com</code></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+</tbody>
+</table>
+<div class="NOTE">
+<p>Note</p>
+<p>Because Google Mobile Services isn't available in China, devices in China managed by Intune can't use features that require Google Mobile Services. These features include: Google Play Protect capabilities such as Play Integrity Verdict, Managing apps from the Google Play Store, Android Enterprise capabilities (see this <a href="https://support.google.com/work/android/answer/6270910" data-linktype="external">Google documentation</a>). Additionally, the Intune Company Portal app for Android uses Google Mobile Services to communicate with the Microsoft Intune service. Because Google Play services isn't available in China, some tasks can require up to 8 hours to finish. For more information, see <a href="../app-management/manage-without-gms#limitations-of-intune-management-when-gms-is-unavailable" data-linktype="relative-path">Limitations of Intune management when GMS is unavailable</a>.</p>
+</div>
+<p><strong>Android port information</strong> - Depending on how you choose to manage Android devices, you might need to open the Google Android Enterprise ports and/or the Android push notification. For more information on Android management methods supported, see the <a href="../device-enrollment/android/guide" data-linktype="relative-path">Android enrollment documentation</a>.</p>
+<h4 id="apple-dependencies">Apple dependencies</h4>
+<p>For information about Apple specific endpoints, see the following resources:</p>
+<ul>
+<li><a href="https://support.apple.com/HT210060" data-linktype="external">Use Apple products on enterprise networks</a></li>
+<li><a href="https://support.apple.com/HT202944" data-linktype="external">TCP and UDP ports used by Apple software products</a></li>
+<li><a href="https://support.apple.com/HT201999" data-linktype="external">About macOS, iOS/iPadOS, and iTunes server host connections and iTunes background processes</a></li>
+<li><a href="https://support.apple.com/HT203609" data-linktype="external">If your macOS and iOS/iPadOS clients aren't getting Apple push notifications</a></li>
+</ul>
+<h4 id="delivery-optimization-dependencies">Delivery optimization dependencies</h4>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Desc</th>
+<th>Category</th>
+<th>ER</th>
+<th>Addresses</th>
+<th>Ports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>172</td>
+<td>MDM - Delivery Optimization Dependencies</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>*.do.dsp.mp.microsoft.com</code><br><code>*.dl.delivery.mp.microsoft.com</code><br></td>
+<td><strong>TCP:</strong> 80, 443</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Port requirements</strong> - For client-service communication, it uses HTTP or HTTPS over port 80/443. Optionally, for peer-to-peer traffic, Delivery Optimization uses 7680 for TCP/IP and Teredo on port 3544 for NAT traversal. For more information, see <a href="/en-us/windows/deployment/do/" data-linktype="absolute-path">Delivery Optimization documentation</a></p>
+<p><strong>Proxy requirements</strong> - To use Delivery Optimization, you must allow Byte Range requests. For more information, see <a href="/en-us/windows/deployment/do/waas-delivery-optimization-faq#what-are-the-requirements-if-i-use-a-proxy" data-linktype="absolute-path">Proxy requirements for Delivery Optimization</a>.</p>
+<p><strong>Firewall requirements</strong> - Allow the following hostnames through your firewall to support Delivery Optimization. For communication between clients and the Delivery Optimization cloud service:</p>
+<ul>
+<li><code>*.do.dsp.mp.microsoft.com</code></li>
+</ul>
+<p>For Delivery Optimization metadata:</p>
+<ul>
+<li><code>*.dl.delivery.mp.microsoft.com</code></li>
+</ul>
+<div class="TIP">
+<p>Tip</p>
+<p>Review dependencies for client-service peer-to-peer solutions that you use to help ensure support for cloud-based management. For example, Windows BranchCache relies on locally available groups that might not be available through Microsoft Entra ID, which is Intune's identity solution.</p>
+</div>
+<h4 id="windows-push-notification-services-wns-dependencies">Windows Push Notification Services (WNS) dependencies</h4>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Desc</th>
+<th>Category</th>
+<th>ER</th>
+<th>Addresses</th>
+<th>Ports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>171</td>
+<td>MEM - WNS Dependencies</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>*.notify.windows.com</code><br><code>*.wns.windows.com</code><br><code>sinwns1011421.wns.windows.com</code><br><code>sin.notify.windows.com</code><br></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+</tbody>
+</table>
+<p>For Intune-managed Windows devices managed using Mobile Device Management (MDM), device actions and other immediate activities require the use of Windows Push Notification Services (WNS). For more information, see <a href="/en-us/windows/uwp/design/shell/tiles-and-notifications/firewall-allowlist-config" data-linktype="absolute-path">Allowing Windows Notification traffic through enterprise firewalls</a>.</p>
+<h3 id="remote-help">Remote Help</h3>
+<p>In addition to configuring the network requirements listed in the following table, you need to configure the network requirements for Azure communication services as well. For more information, see <a href="/en-us/azure/communication-services/concepts/voice-video-calling/network-requirements" data-linktype="absolute-path">Azure communication services network requirements</a>.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Desc</th>
+<th>Category</th>
+<th>ER</th>
+<th>Addresses</th>
+<th>Ports</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>181</td>
+<td>MEM - Remote Help Feature</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>*.support.services.microsoft.com</code><br><code>remoteassistance.support.services.microsoft.com</code><br><code>teams.microsoft.com</code><br><code>remoteassistanceprodacs.communication.azure.com</code><br><code>edge.skype.com</code><br><code>aadcdn.msftauth.net</code><br><code>aadcdn.msauth.net</code><br><code>alcdn.msauth.net</code><br><code>wcpstatic.microsoft.com</code><br><code>*.aria.microsoft.com</code><br><code>browser.pipe.aria.microsoft.com</code><br><code>*.events.data.microsoft.com</code><br><code>v10c.events.data.microsoft.com</code><br><code>*.monitor.azure.com</code><br><code>js.monitor.azure.com</code><br><code>edge.microsoft.com</code><br><code>*.trouter.communication.microsoft.com</code><br><code>*.trouter.teams.microsoft.com</code><br><code>*.trouter.communications.svc.cloud.microsoft</code><br><code>api.flightproxy.skype.com</code><br><code>ecs.communication.microsoft.com</code><br><code>remotehelp.microsoft.com</code><br><code>remoteassistanceprodacseu.communication.azure.com</code>(this endpoint is only for EU customers)<br></td>
+<td><strong>TCP:</strong> 443</td>
+<td></td>
+</tr>
+<tr>
+<td>187</td>
+<td>Dependency - Remote Help web pubsub</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>*.webpubsub.azure.com</code><br> <code>AMSUA0101-RemoteAssistService-pubsub.webpubsub.azure.com</code><br></td>
+<td><strong>TCP:</strong> 443</td>
+<td></td>
+</tr>
+<tr>
+<td>188</td>
+<td>Remote Help Dependency for GCC customers</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>remoteassistanceweb-gcc.usgov.communication.azure.us</code><br><code>gcc.remotehelp.microsoft.com</code><br><code>gcc.relay.remotehelp.microsoft.com</code><br><code>*.gov.teams.microsoft.us</code></td>
+<td><strong>TCP:</strong> 443</td>
+<td></td>
+</tr>
+<tr>
+<td>N/A</td>
+<td>Remote Help for Windows unattended access - Remote Sign-in dependencies</td>
+<td>Default<br>Required</td>
+<td>N/A</td>
+<td>See Notes</td>
+<td>See Notes</td>
+<td>Remote Sign-in requires the <a href="/en-us/azure/virtual-desktop/required-fqdn-endpoint#session-host-virtual-machines" data-linktype="absolute-path">Azure Virtual Desktop session host endpoints</a>. Commercial customers should use the <strong>Azure cloud</strong> endpoints. Government Community Cloud (GCC) customers should use the <strong>Azure for US Government</strong> endpoints.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="windows-autopilot-dependencies">Windows Autopilot dependencies</h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Desc</th>
+<th>Category</th>
+<th>ER</th>
+<th>Addresses</th>
+<th>Ports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>164</td>
+<td>Windows Autopilot - Windows Update</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>*.windowsupdate.com</code><br><code>*.dl.delivery.mp.microsoft.com</code><br><code>*.prod.do.dsp.mp.microsoft.com</code><br><code>*.delivery.mp.microsoft.com</code><br><code>*.update.microsoft.com</code><br><code>tsfe.trafficshaping.dsp.mp.microsoft.com</code><br><code>adl.windows.com</code><br></td>
+<td><strong>TCP:</strong> 80, 443</td>
+</tr>
+<tr>
+<td>165</td>
+<td>Windows Autopilot - NTP Sync</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>time.windows.com</code></td>
+<td><strong>UDP:</strong> 123</td>
+</tr>
+<tr>
+<td>169</td>
+<td>Windows Autopilot - WNS Dependencies</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>clientconfig.passport.net</code><br><code>windowsphone.com</code><br><code>*.s-microsoft.com</code><br><code>c.s-microsoft.com</code></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+<tr>
+<td>173</td>
+<td>Windows Autopilot - Third-party deployment dependencies</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>ekop.intel.com</code><br><code>ekcert.spserv.microsoft.com</code><br><code>ftpm.amd.com</code><br></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+<tr>
+<td>182</td>
+<td>Windows Autopilot - Diagnostics upload</td>
+<td>Default<br>Required</td>
+<td>False</td>
+<td><code>amsua0101lmsas.blob.core.windows.net</code><br><code>amsua0102lmsas.blob.core.windows.net</code><br><code>amsua0201lmsas.blob.core.windows.net</code><br><code>amsua0202lmsas.blob.core.windows.net</code><br><code>amsua0401lmsas.blob.core.windows.net</code><br><code>amsua0402lmsas.blob.core.windows.net</code><br><code>amsua0501lmsas.blob.core.windows.net</code><br><code>amsua0502lmsas.blob.core.windows.net</code><br><code>amsua0601lmsas.blob.core.windows.net</code><br><code>amsua0602lmsas.blob.core.windows.net</code><br><code>amsua0701lmsas.blob.core.windows.net</code><br><code>amsua0702lmsas.blob.core.windows.net</code><br><code>amsua0801lmsas.blob.core.windows.net</code><br><code>amsua0901lmsas.blob.core.windows.net</code><br><code>amsua0902lmsas.blob.core.windows.net</code><br><code>amsub0101lmsas.blob.core.windows.net</code><br><code>amsub0102lmsas.blob.core.windows.net</code><br><code>amsub0201lmsas.blob.core.windows.net</code><br><code>amsub0202lmsas.blob.core.windows.net</code><br><code>amsub0301lmsas.blob.core.windows.net</code><br><code>amsub0302lmsas.blob.core.windows.net</code><br><code>amsub0501lmsas.blob.core.windows.net</code><br><code>amsub0502lmsas.blob.core.windows.net</code><br><code>amsub0601lmsas.blob.core.windows.net</code><br><code>amsub0701lmsas.blob.core.windows.net</code><br><code>amsub0801lmsas.blob.core.windows.net</code><br><code>amsub0901lmsas.blob.core.windows.net</code><br><code>amsuc0101lmsas.blob.core.windows.net</code><br><code>amsuc0201lmsas.blob.core.windows.net</code><br><code>amsuc0301lmsas.blob.core.windows.net</code><br><code>amsuc0501lmsas.blob.core.windows.net</code><br><code>amsuc0601lmsas.blob.core.windows.net</code><br><code>amsud0101lmsas.blob.core.windows.net</code><br><code>amsuin01lmsas.blob.core.windows.net</code><br></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+</tbody>
+</table>
+<h2 id="endpoint-analytics">Endpoint analytics</h2>
+<p>For more information on the required endpoints for endpoint analytics, see <a href="../endpoint-analytics/#prerequisites" data-linktype="relative-path">Device action: collect diagnostics</a>.</p>
+<h2 id="diagnostics-collection">Diagnostics collection</h2>
+<p>For more information on the required endpoints for diagnostic collection, see <a href="../device-management/actions/collect-diagnostics#prerequisites" data-linktype="relative-path">Network and connectivity requirements</a>.</p>
+<h2 id="microsoft-defender-for-endpoint">Microsoft Defender for Endpoint</h2>
+<p>For more information about configuring Defender for Endpoint connectivity, see <a href="../device-security/microsoft-defender/security-settings-management#connectivity-requirements" data-linktype="relative-path">Connectivity Requirements</a>.</p>
+<p>To support Defender for Endpoint security settings management, allow the following hostnames through your firewall.
+For communication between clients and the cloud service:</p>
+<ul>
+<li><p><code>*.dm.microsoft.com</code> - The use of a wildcard supports the cloud-service endpoints that are used for enrollment, check-in, and reporting, and which can change as the service scales.</p>
+<div class="IMPORTANT">
+<p>Important</p>
+<p>SSL Inspection isn't supported on endpoints required for Microsoft Defender for Endpoint.</p>
+</div>
+</li>
+</ul>
+<h2 id="microsoft-intune-endpoint-privilege-management">Microsoft Intune Endpoint Privilege Management</h2>
+<p>To support Endpoint Privilege Management, allow the following hostnames on tcp port 443 through your firewall</p>
+<p>For communication between clients and the cloud service:</p>
+<ul>
+<li><p><code>*.dm.microsoft.com</code> - The use of a wildcard supports the cloud-service endpoints that are used for enrollment, check-in, and reporting, and which can change as the service scales.</p>
+</li>
+<li><p><code>*.events.data.microsoft.com</code> - Used by Intune-managed devices to send <a href="../epm/ref-data-collection" data-linktype="relative-path">optional reporting data</a> to the Intune data collection endpoint.</p>
+<div class="IMPORTANT">
+<p>Important</p>
+<p>SSL Inspection isn't supported on endpoints required for Endpoint Privilege Management.</p>
+</div>
+</li>
+</ul>
+<p>For more information, see the <a href="../epm/overview" data-linktype="relative-path">Overview of Endpoint Privilege Management</a>.</p>
+<h2 id="microsoft-security-copilot">Microsoft Security Copilot</h2>
+<p>To ensure communication between Security Copilot and certain security solutions, you must allow Security Copilot's egress IPs to contact the solution.
+For information on the required endpoints, see <a href="/en-us/copilot/security/plugin-ip-address" data-linktype="absolute-path">Microsoft Security Copilot egress IPs</a> in the Security Copilot documentation.</p>
+<h2 id="microsoft-store">Microsoft Store</h2>
+<p>Managed Windows devices that use the Microsoft Store either to acquire, install, or update apps need access to these endpoints on tcp ports 80 and 443 through your firewall.</p>
+<p><strong>Microsoft Store API (AppInstallManager):</strong></p>
+<ul>
+<li><code>displaycatalog.mp.microsoft.com</code></li>
+<li><code>purchase.md.mp.microsoft.com</code></li>
+<li><code>licensing.mp.microsoft.com</code></li>
+<li><code>storeedgefd.dsx.mp.microsoft.com</code></li>
+</ul>
+<div class="IMPORTANT">
+<p>Important</p>
+<p>SSL Inspection isn't supported on endpoints required for Microsoft Store API.</p>
+</div>
+<p><strong>Windows Update Agent:</strong></p>
+<p>For details, see the following resources:</p>
+<ul>
+<li><p><a href="/en-us/windows/privacy/manage-windows-11-endpoints" data-linktype="absolute-path">Manage connection endpoints for Windows 11 Enterprise</a></p>
+</li>
+<li><p><a href="/en-us/windows/privacy/manage-windows-21h2-endpoints" data-linktype="absolute-path">Manage connection endpoints for Windows 10 Enterprise, version 21H2</a></p>
+<div class="NOTE">
+<p>Note</p>
+<p>On October 14, 2025, <a href="/en-us/lifecycle/announcements/windows-10-end-of-support" data-linktype="absolute-path">Windows 10 reached end of support</a> and won't receive quality and feature updates. Windows 10 is an <strong>allowed</strong> version in Intune. Devices running this version can still enroll in Intune and use eligible features, but functionality won't be guaranteed and can vary.</p>
+</div>
+</li>
+</ul>
+<p><strong>Win32 content download:</strong></p>
+<p>Win32 content download locations and endpoints are unique per application and are provided by the external publisher. You can find the location for each Win32 Store app using the following command on a test system (you can obtain the [PackageId] for a Store app by referencing the <strong>Package Identifier</strong> property of the app after adding it to Microsoft Intune):</p>
+<ul>
+<li><code>winget show [PackageId]</code></li>
+</ul>
+<p>The <strong>Installer Url</strong> property either shows the external download location or the region-based (Microsoft-hosted) fallback cache based on whether the cache is in-use. The content download location can change between the cache and external location.</p>
+<p><strong>Microsoft-hosted Win32 app fallback cache:</strong></p>
+<ul>
+<li><code>cdn.storeedgefd.dsx.mp.microsoft.com</code></li>
+</ul>
+<p><strong>Delivery Optimization (optional, required for peering):</strong></p>
+<p>For details, see the following resource:</p>
+<ul>
+<li><a href="/en-us/windows/deployment/do/delivery-optimization-endpoints" data-linktype="absolute-path">Microsoft Connected Cache content and services endpoints</a></li>
+</ul>
+<h2 id="migrating-device-health-attestation-compliance-policies-to-microsoft-azure-attestation">Migrating device health attestation compliance policies to Microsoft Azure attestation</h2>
+<p>If a customer enables any of the Windows Compliance policy - Device Health settings, then Windows 11 devices begin to use a Microsoft Azure Attestation (MAA) service based on their Intune tenant location.
+However, Windows 10 and GCCH/DOD environments continue to use the existing Device Health Attestation DHA endpoint 'has.spserv.microsoft.com' for device health attestation reporting and isn't impacted by this change.</p>
+<p>If a customer has firewall policies that prevent access to the new Intune MAA service for Windows 11, then Windows 11 devices with assigned compliance policies using any of the device health settings (BitLocker, Secure Boot, Code Integrity) will fall out of compliance as they're unable to reach the MAA attestation endpoints for their location.</p>
+<p>Ensure that there are no firewall rules blocking outbound HTTPS/443 traffic, and that SSL Traffic inspection isn't in place for the endpoints listed in this section, based on your Intune tenant's location.</p>
+<p>To find your tenant location navigate to the Intune admin center &gt; <strong>Tenant administration</strong> &gt; <strong>Tenant status</strong> &gt; <strong>Tenant details</strong>, see Tenant location.</p>
+<div class="tabGroup" id="tabgroup_1">
+<ul role="tablist">
+<li role="presentation">
+<a href="#tabpanel_1_north-america" role="tab" aria-controls="tabpanel_1_north-america" data-tab="north-america" tabindex="0" aria-selected="true" data-linktype="self-bookmark">North America</a>
+</li>
+<li role="presentation">
+<a href="#tabpanel_1_europe" role="tab" aria-controls="tabpanel_1_europe" data-tab="europe" tabindex="-1" data-linktype="self-bookmark">Europe</a>
+</li>
+<li role="presentation">
+<a href="#tabpanel_1_asia-pacific" role="tab" aria-controls="tabpanel_1_asia-pacific" data-tab="asia-pacific" tabindex="-1" data-linktype="self-bookmark">Asia Pacific</a>
+</li>
+</ul>
+<section id="tabpanel_1_north-america" role="tabpanel" data-tab="north-america">
+
+<ul>
+<li><p>'https://intunemaape1.eus.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape2.eus2.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape3.cus.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape4.wus.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape5.scus.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape6.ncus.attest.azure.net'</p>
+</li>
+</ul>
+</section>
+<section id="tabpanel_1_europe" role="tabpanel" data-tab="europe" aria-hidden="true" hidden="hidden">
+
+<ul>
+<li><p>'https://intunemaape7.neu.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape8.neu.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape9.neu.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape10.weu.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape11.weu.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape12.weu.attest.azure.net'</p>
+</li>
+</ul>
+</section>
+<section id="tabpanel_1_asia-pacific" role="tabpanel" data-tab="asia-pacific" aria-hidden="true" hidden="hidden">
+
+<ul>
+<li><p>'https://intunemaape13.jpe.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape17.jpe.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape18.jpe.attest.azure.net'</p>
+</li>
+<li><p>'https://intunemaape19.jpe.attest.azure.net'</p>
+</li>
+</ul>
+</section>
+</div>
+<h2 id="network-requirements-for-macos-app-and-script-deployments">Network requirements for macOS app and script deployments</h2>
+<p>If you're using Intune to deploy apps or scripts on macOS, you also need to grant access to endpoints in which your tenant currently resides.</p>
+<p>Different endpoints are used depending on your tenant location. To find your tenant location, sign in to the <a href="https://go.microsoft.com/fwlink/?linkid=2109431" data-linktype="external">Microsoft Intune admin center</a>, choose <strong>Tenant administration</strong> &gt; <strong>Tenant details</strong> &gt; <strong>Tenant location</strong> with a value of <em>North America 0501</em> or similar. Using the region in the location (North America in <em>North America 0501</em>), review the following table for the CDN endpoints and ports required:</p>
+<table>
+<thead>
+<tr>
+<th>Region</th>
+<th>CDN</th>
+<th>Port</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>North America</td>
+<td><code>macsidecar.manage.microsoft.com</code></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+<tr>
+<td>Europe</td>
+<td><code>macsidecareu.manage.microsoft.com</code></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+<tr>
+<td>Asia Pacific</td>
+<td><code>macsidecarap.manage.microsoft.com</code></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+</tbody>
+</table>
+<h2 id="network-requirements-for-powershell-scripts-and-win32-apps">Network requirements for PowerShell scripts and Win32 apps</h2>
+<p>If you're using Intune for scenarios that use the Intune management extension, like deploying <a href="../app-management/deployment/win32" data-linktype="relative-path">Win32 apps</a>, <a href="../device-management/tools/run-powershell-scripts-windows" data-linktype="relative-path">PowerShell scripts</a>, <a href="../device-management/tools/deploy-remediations" data-linktype="relative-path">remediations</a>, <a href="../endpoint-analytics/" data-linktype="relative-path">endpoint analytics</a>, <a href="../device-security/compliance/custom-settings" data-linktype="relative-path">custom compliance policies</a> or <a href="../device-configuration/templates/configure-bios-windows" data-linktype="relative-path">BIOS configuration profiles</a>, you also need to grant access to endpoints in which your tenant currently resides.</p>
+<p>Different endpoints are used depending on your tenant location. To find your tenant location, sign in to the <a href="https://go.microsoft.com/fwlink/?linkid=2109431" data-linktype="external">Microsoft Intune admin center</a>, choose <strong>Tenant administration</strong> &gt; <strong>Tenant details</strong> &gt; <strong>Tenant location</strong> with a value of <em>North America 0501</em> or similar. Using the region in the location (North America in <em>North America 0501</em>), review the following table for the CDN endpoints and ports required:</p>
+<div class="NOTE">
+<p>Note</p>
+<p><strong>Allow HTTP Partial response</strong> is required for Scripts &amp; Win32 Apps endpoints.</p>
+</div>
+<table>
+<thead>
+<tr>
+<th>Region</th>
+<th>CDN</th>
+<th>Port</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All regions</td>
+<td><code>*.trouter.communications.svc.cloud.microsoft</code></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+<tr>
+<td>North America</td>
+<td><code>imeswda-afd-primary.manage.microsoft.com</code><br><code>imeswda-afd-secondary.manage.microsoft.com</code><br><code>imeswda-afd-hotfix.manage.microsoft.com</code></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+<tr>
+<td>Europe</td>
+<td><code>imeswdb-afd-primary.manage.microsoft.com</code><br><code>imeswdb-afd-secondary.manage.microsoft.com</code><br><code>imeswdb-afd-hotfix.manage.microsoft.com</code></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+<tr>
+<td>Asia Pacific</td>
+<td><code>imeswdc-afd-primary.manage.microsoft.com</code><br><code>imeswdc-afd-secondary.manage.microsoft.com</code><br><code>imeswdc-afd-hotfix.manage.microsoft.com</code></td>
+<td><strong>TCP:</strong> 443</td>
+</tr>
+</tbody>
+</table>
+<p>For diagnostic data used to monitor the health of the client side components:</p>
+<ul>
+<li><code>*.events.data.microsoft.com</code></li>
+</ul>
+<h2 id="windows-autopatch">Windows Autopatch</h2>
+<p><a name="windows-update-for-business-deployment-service"></a></p>
+<p>For more information on the required endpoints for Windows Autopatch, see <a href="/en-us/windows/deployment/windows-autopatch/prepare/windows-autopatch-configure-network#required-microsoft-product-endpoints" data-linktype="absolute-path">Windows Autopatch prerequisites</a>.</p>
+<h2 id="azure-front-door-connectivity-diagnostics-tool">Azure Front Door Connectivity Diagnostics Tool</h2>
+<p>To help with validating connectivity to the Azure Front Door (AFD) IP addresses used by Intune, the <a href="https://download.microsoft.com/download/52de3524-4108-47e5-acda-5cc820107759/Test-IntuneAFDConnectivity.ps1" data-linktype="external">Test-IntuneAFDConnectivity.ps1</a> script can be used to test connectivity to the required AFD IP address ranges and service endpoints.</p>
+<p>This diagnostics tool includes checks for:</p>
+<ul>
+<li>DNS Resolution of Intune service endpoints</li>
+<li>Outbound TCP Connectivity on ports 80 and 443 to AFD IP addresses</li>
+<li>HTTPS validation to the Intune cloud service</li>
+</ul>
+<h3 id="prerequisites">Prerequisites</h3>
+<p>Before running the script, ensure you have:</p>
+<ul>
+<li>PowerShell 5.1 or later</li>
+<li>Connectivity to Network endpoints for Microsoft Intune, as defined in this article.</li>
+</ul>
+<h3 id="usage">Usage</h3>
+<p>Run the script from an Intune-managed device to test connectivity to the Intune network endpoints using Azure Front Door. The script can be run in the context of the logged-on user or as the Local System account (Device context).</p>
+<h4 id="script-execution">Script Execution</h4>
+<p><strong>Option 1: Run as Current User</strong></p>
+<p>Open <strong>PowerShell</strong> as the current user, navigate to the directory containing the script and run with the following command:</p>
+<pre><code class="lang-powershell">.\Test-IntuneAFDConnectivity.ps1
+</code></pre>
+<p><strong>Option 2: Run as System (Device Context)</strong></p>
+<p>To test connectivity as the device itself, use <a href="/en-us/sysinternals/downloads/psexec" data-linktype="absolute-path">PsExec</a> from <a href="/en-us/sysinternals/downloads/pstools" data-linktype="absolute-path">Microsoft Sysinternals</a>.</p>
+<ol>
+<li><p>Download <a href="/en-us/sysinternals/downloads/psexec" data-linktype="absolute-path">PsExec</a></p>
+</li>
+<li><p>Open <strong>PowerShell</strong> as an Administrator. Navigate to the directory containing <strong>PsExec</strong>.</p>
+</li>
+<li><p>Run the following command to run the script as SYSTEM:</p>
+</li>
+</ol>
+<pre><code class="lang-powershell">.\psexec.exe -accepteula -i -s powershell.exe
+</code></pre>
+<ol>
+<li>In the new PowerShell window, navigate to the directory containing the script and run with the following command:</li>
+</ol>
+<pre><code class="lang-powershell">.\Test-IntuneAFDConnectivity.ps1
+</code></pre>
+<h3 id="options-and-commands">Options and Commands</h3>
+<p>Use the following options based on your environment:</p>
+<table>
+<thead>
+<tr>
+<th>Cloud</th>
+<th>Command</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Public Cloud (Default)</td>
+<td><code>.\Test-IntuneAFDConnectivity.ps1</code></td>
+<td>Tests connectivity to Public Cloud environments</td>
+</tr>
+<tr>
+<td>Government Cloud</td>
+<td><code>.\Test-IntuneAFDConnectivity.ps1 -CloudType gov</code></td>
+<td>Tests connectivity to US Government, GCC High, and DoD environments</td>
+</tr>
+<tr>
+<td>Export Results with Detailed Logging</td>
+<td><code>.\Test-IntuneAFDConnectivity.ps1 -LogLevel Detailed -OutputPath "C:\Logs" -Verbose</code></td>
+<td>Runs tests with detailed logging and saves results to the specified output directory</td>
+</tr>
+</tbody>
+</table>
+<h3 id="troubleshooting">Troubleshooting</h3>
+<p>If the script reports a failure (Exit Code 1):</p>
+<ul>
+<li><p><strong>If the Azure Front Door IP Address tests show failed IPs or IP ranges:</strong> Your firewall, proxy, or VPN may be blocking outbound connections on ports <strong>443</strong> or <strong>80</strong> to those Azure Front Door IPs.</p>
+</li>
+<li><p><strong>If the Service Endpoint test shows "HTTPS endpoint unreachable":</strong> The required Intune service FQDNs or Azure Front Door IPs may not be reachable, or a DNS, proxy, or HTTPS inspection issue is preventing connection to the Intune service FQDN.</p>
+</li>
+<li><p><strong>Review the network endpoints for Microsoft Intune</strong> (as detailed in this article) and ensure your firewall, VPN, or proxy allows all required Intune service FQDNs, Azure Front Door IP ranges, and ports.</p>
+</li>
+<li><p><strong>Check detailed results</strong> in the saved output file, or run the script with detailed logging (-LogLevel Detailed and -Verbose) to capture more diagnostic information.</p>
+</li>
+</ul>
+<h2 id="consolidated-endpoint-list">Consolidated Endpoint List</h2>
+<p>To make it easier to configure services through firewalls, the following is a consolidated list of the FQDNs and IP Subnets used by Intune managed devices.</p>
+<p>These lists include only those endpoints that that are used by Intune managed devices. These lists do not include additional endpoints that were provided by the Office 365 Endpoint service but not used by Intune.</p>
+<p>FQDNs</p>
+<pre><code>*.delivery.mp.microsoft.com
+*.dl.delivery.mp.microsoft.com
+*.dm.microsoft.com
+*.do.dsp.mp.microsoft.com
+*.events.data.microsoft.com
+*.gov.teams.microsoft.us
+*.manage.microsoft.com
+*.monitor.azure.com
+*.notify.windows.com
+*.powershellgallery.com
+*.s-microsoft.com
+*.support.services.microsoft.com
+*.trouter.communication.microsoft.com
+*.trouter.communications.svc.cloud.microsoft
+*.trouter.teams.microsoft.com
+*.update.microsoft.com
+*.webpubsub.azure.com
+*.windowsupdate.com
+*.wns.windows.com
+aadcdn.msauth.net
+aadcdn.msftauth.net
+aam-content-cdn.manage.microsoft.com
+adl.windows.com
+aka.ms
+api.flightproxy.skype.com
+browser.pipe.aria.microsoft.com
+cdn.oneget.org
+certauth.enterpriseregistration.windows.net
+clientconfig.passport.net
+config.edge.skype.com
+config.office.com
+displaycatalog.mp.microsoft.com
+dl.delivery.mp.microsoft.com
+ecs.communication.microsoft.com
+ecs.office.com
+edge.microsoft.com
+edge.skype.com
+ekcert.spserv.microsoft.com
+ekop.intel.com
+enterpriseregistration.windows.net
+fd.api.orgmsg.microsoft.com
+ftpm.amd.com
+go.microsoft.com
+graph.windows.net
+intunemaape1.eus.attest.azure.net
+intunemaape2.eus2.attest.azure.net
+intunemaape3.cus.attest.azure.net
+intunemaape4.wus.attest.azure.net
+intunemaape5.scus.attest.azure.net
+intunemaape7.neu.attest.azure.net
+intunemaape8.neu.attest.azure.net
+intunemaape9.neu.attest.azure.net
+intunemaape10.weu.attest.azure.net
+intunemaape11.weu.attest.azure.net
+intunemaape12.weu.attest.azure.net
+intunemaape13.jpe.attest.azure.net
+intunemaape17.jpe.attest.azure.net
+intunemaape18.jpe.attest.azure.net
+intunemaape19.jpe.attest.azure.net
+amsua0101lmsas.blob.core.windows.net
+amsua0102lmsas.blob.core.windows.net
+amsua0201lmsas.blob.core.windows.net
+amsua0202lmsas.blob.core.windows.net
+amsua0401lmsas.blob.core.windows.net
+amsua0402lmsas.blob.core.windows.net
+amsua0501lmsas.blob.core.windows.net
+amsua0502lmsas.blob.core.windows.net
+amsua0601lmsas.blob.core.windows.net
+amsua0602lmsas.blob.core.windows.net
+amsua0701lmsas.blob.core.windows.net
+amsua0702lmsas.blob.core.windows.net
+amsua0801lmsas.blob.core.windows.net
+amsua0901lmsas.blob.core.windows.net
+amsua0902lmsas.blob.core.windows.net
+amsub0101lmsas.blob.core.windows.net
+amsub0102lmsas.blob.core.windows.net
+amsub0201lmsas.blob.core.windows.net
+amsub0202lmsas.blob.core.windows.net
+amsub0301lmsas.blob.core.windows.net
+amsub0302lmsas.blob.core.windows.net
+amsub0501lmsas.blob.core.windows.net
+amsub0502lmsas.blob.core.windows.net
+amsub0601lmsas.blob.core.windows.net
+amsub0701lmsas.blob.core.windows.net
+amsub0801lmsas.blob.core.windows.net
+amsub0901lmsas.blob.core.windows.net
+amsuc0101lmsas.blob.core.windows.net
+amsuc0201lmsas.blob.core.windows.net
+amsuc0301lmsas.blob.core.windows.net
+amsuc0501lmsas.blob.core.windows.net
+amsuc0601lmsas.blob.core.windows.net
+amsud0101lmsas.blob.core.windows.net
+amsuin01lmsas.blob.core.windows.net
+licensing.mp.microsoft.com
+login.live.com
+login.microsoftonline.com
+manage.microsoft.com
+purchase.md.mp.microsoft.com
+remoteassistanceprodacs.communication.azure.com
+remoteassistanceprodacseu.communication.azure.com
+remoteassistanceweb.usgov.communication.azure.us
+remotehelp.microsoft.com
+ris.prod.api.personalization.ideas.microsoft.com
+storeedgefd.dsx.mp.microsoft.com
+teams.microsoft.com
+time.windows.com
+tsfe.trafficshaping.dsp.mp.microsoft.com
+wcpstatic.microsoft.com
+windowsphone.com
+</code></pre>
+<p>IP Subnets</p>
+<pre><code>4.145.74.224/27
+4.150.254.64/27
+4.154.145.224/27
+4.200.254.32/27
+4.207.244.0/27
+4.213.25.64/27
+4.213.86.128/25
+4.216.205.32/27
+4.237.143.128/25
+13.67.13.176/28
+13.67.15.128/27
+13.69.67.224/28
+13.69.231.128/28
+13.70.78.128/28
+13.70.79.128/27
+13.74.111.192/27
+13.77.53.176/28
+13.86.221.176/28
+13.89.174.240/28
+13.89.175.192/28
+20.37.153.0/24
+20.37.192.128/25
+20.38.81.0/24
+20.41.1.0/24
+20.42.1.0/24
+20.42.130.0/24
+20.42.224.128/25
+20.43.129.0/24
+20.44.19.224/27
+20.91.147.72/29
+20.168.189.128/27
+20.189.172.160/27
+20.189.229.0/25
+20.191.167.0/25
+20.192.159.40/29
+20.192.174.216/29
+20.199.207.192/28
+20.204.193.10/31
+20.204.193.12/30
+20.204.194.128/31
+20.208.149.192/27
+20.208.157.128/27
+20.214.131.176/29
+40.67.121.224/27
+40.70.151.32/28
+40.71.14.96/28
+40.74.25.0/24
+40.78.245.240/28
+40.78.247.128/27
+40.79.197.64/27
+40.79.197.96/28
+40.80.180.208/28
+40.80.180.224/27
+40.80.184.128/25
+40.82.248.224/28
+40.82.249.128/25
+40.84.70.128/25
+40.119.8.128/25
+48.218.252.128/25
+52.150.137.0/25
+52.162.111.96/28
+52.168.116.128/27
+52.182.141.192/27
+52.236.189.96/27
+52.240.244.160/27
+57.151.0.192/27
+57.153.235.0/25
+57.154.140.128/25
+57.154.195.0/25
+57.155.45.128/25
+68.218.134.96/27
+74.224.214.64/27
+74.242.35.0/25
+104.46.162.96/27
+104.208.197.64/27
+172.160.217.160/27
+172.201.237.160/27
+172.202.86.192/27
+172.205.63.0/25
+172.212.214.0/25
+172.215.131.0/27
+13.107.219.0/24
+13.107.227.0/24
+13.107.228.0/23
+150.171.97.0/24
+2620:1ec:40::/48
+2620:1ec:49::/48
+2620:1ec:4a::/47
+</code></pre>
+<h2 id="related-content">Related content</h2>
+<p><a href="/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges" data-linktype="absolute-path">Office 365 URLs and IP address ranges</a></p>
+<p><a href="https://support.office.com/article/client-connectivity-4232abcf-4ae5-43aa-bfa1-9a078a99c78b" data-linktype="external">Microsoft 365 network connectivity overview</a></p>
+<p><a href="https://support.office.com/article/content-delivery-networks-0140f704-6614-49bb-aa6c-89b75dcd7f1f" data-linktype="external">Content delivery networks (CDNs)</a></p>
+<p><a href="/en-us/microsoft-365/enterprise/additional-office365-ip-addresses-and-urls" data-linktype="absolute-path">Other endpoints not included in the Office 365 IP Address and URL Web service</a></p>
+<p><a href="/en-us/microsoft-365/enterprise/managing-office-365-endpoints" data-linktype="absolute-path">Managing Office 365 endpoints</a></p>
+<!--links-->
+</div>
+					
+		<div
+			id="ms--inline-notifications"
+			class="margin-block-xs"
+			data-bi-name="inline-notification"
+		></div>
+	 
+		<div
+			id="assertive-live-region"
+			role="alert"
+			aria-live="assertive"
+			class="visually-hidden"
+			aria-relevant="additions"
+			aria-atomic="true"
+		></div>
+		<div
+			id="polite-live-region"
+			role="status"
+			aria-live="polite"
+			class="visually-hidden"
+			aria-relevant="additions"
+			aria-atomic="true"
+		></div>
+	
+					
+		<!-- feedback section -->
+		<section
+			id="site-user-feedback-footer"
+			class="font-size-sm margin-top-md display-none-print display-none-desktop"
+			data-test-id="site-user-feedback-footer"
+			data-bi-name="site-feedback-section"
+		>
+			<hr class="hr" />
+			<h2 id="ms--feedback" class="title is-3">Feedback</h2>
+			<div class="display-flex flex-wrap-wrap align-items-center">
+				<p class="font-weight-semibold margin-xxs margin-left-none">
+					Was this page helpful?
+				</p>
+				<div class="buttons">
+					<button
+						class="thumb-rating-button like button button-primary button-sm"
+						data-test-id="footer-rating-yes"
+						data-binary-rating-response="rating-yes"
+						type="button"
+						title="This article is helpful"
+						data-bi-name="button-rating-yes"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-like"></span>
+						</span>
+						<span>Yes</span>
+					</button>
+					<button
+						class="thumb-rating-button dislike button button-primary button-sm"
+						id="standard-rating-no-button"
+						hidden
+						data-test-id="footer-rating-no"
+						data-binary-rating-response="rating-no"
+						type="button"
+						title="This article is not helpful"
+						data-bi-name="button-rating-no"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-dislike"></span>
+						</span>
+						<span>No</span>
+					</button>
+					<details
+						class="popover popover-top"
+						id="mobile-help-popover"
+						data-test-id="footer-feedback-popover"
+					>
+						<summary
+							class="thumb-rating-button dislike button button-primary button-sm"
+							data-test-id="details-footer-rating-no"
+							data-binary-rating-response="rating-no"
+							title="This article is not helpful"
+							data-bi-name="button-rating-no"
+							aria-pressed="false"
+							data-bi-an="feedback-unhelpful-popover"
+						>
+							<span class="icon" aria-hidden="true">
+								<span class="docon docon-dislike"></span>
+							</span>
+							<span>No</span>
+						</summary>
+						<div
+							class="popover-content width-200 width-300-tablet"
+							role="dialog"
+							aria-labelledby="popover-heading"
+							aria-describedby="popover-description"
+						>
+							<p id="popover-heading" class="font-size-lg margin-bottom-xxs font-weight-semibold">
+								Need help with this topic?
+							</p>
+							<p id="popover-description" class="font-size-sm margin-bottom-xs">
+								Want to try using Ask Learn to clarify or guide you through this topic?
+							</p>
+							
+		<div class="buttons flex-direction-row flex-wrap justify-content-center gap-xxs">
+			<div>
+		<button
+			class="button button-sm border inner-focus display-none margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-test-id="ask-learn-assistant-modal-entry-mobile-feedback"
+			data-ask-learn-modal-entry-feedback
+			data-bi-an=feedback-unhelpful-popover
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-label="Ask Learn"
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+		</button>
+		<button
+			class="button button-sm display-inline-flex display-none-desktop flex-shrink-0 margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-modal-entry-tablet-feedback"
+			data-ask-learn-modal-entry-feedback
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+		<button
+			class="button button-sm display-none flex-shrink-0 display-inline-flex-desktop margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-flyout-entry-feedback"
+			data-ask-learn-flyout-entry-show-only
+			data-flyout-button="toggle"
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-controls="ask-learn-flyout"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+	</div>
+			<button
+				type="button"
+				class="button button-sm margin-right-xxs"
+				data-help-option="suggest-fix"
+				data-bi-name="feedback-suggest"
+				data-bi-an="feedback-unhelpful-popover"
+				data-test-id="suggest-fix"
+			>
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-feedback"></span>
+				</span>
+				<span> Suggest a fix? </span>
+			</button>
+		</div>
+	
+						</div>
+					</details>
+				</div>
+			</div>
+		</section>
+		<!-- end feedback section -->
+	
+				</div>
+				
+		<div id="ms--additional-resources-mobile" class="display-none-print">
+			<hr class="hr" hidden />
+			<h2 id="ms--additional-resources-mobile-heading" class="title is-3" hidden>
+				Additional resources
+			</h2>
+			 
+		<section
+			id="right-rail-training-mobile"
+			class=""
+			data-bi-name="learning-resource-card"
+			hidden
+		></section>
+	 
+		<section
+			id="right-rail-events-mobile"
+			class=""
+			data-bi-name="events-card"
+			hidden
+		></section>
+	
+		</div>
+	 
+		<div
+			id="article-metadata-footer"
+			data-bi-name="article-metadata-footer"
+			data-test-id="article-metadata-footer"
+			class="page-metadata-container"
+		>
+			<hr class="hr" />
+			<ul class="metadata page-metadata" data-bi-name="page info" lang="en-us" dir="ltr">
+				<li class="visibility-hidden-visual-diff">
+			<span class="badge badge-sm text-wrap-pretty">
+				<span>Last updated on <local-time format="twoDigitNumeric"
+		datetime="2026-08-21T08:00:00.000Z"
+		data-article-date-source="calculated"
+		class="is-invisible"
+	>
+		2026-08-21
+	</local-time></span>
+			</span>
+		</li>
+			</ul>
+		</div>
+	
+			</div>
+		
+				</main>
+				<aside
+					id="layout-body-aside"
+					class="layout-body-aside  "
+					data-bi-name="aside"
+					aria-label="Additional resources"
+			  >
+					
+		<div
+			id="ms--additional-resources"
+			class="right-container padding-sm display-none display-block-desktop height-full"
+			data-bi-name="pageactions"
+		>
+			<div id="affixed-right-container" data-bi-name="right-column">
+				
+		<nav
+			id="side-doc-outline"
+			class="doc-outline border-bottom padding-bottom-xs margin-bottom-xs scrollbar-width-thin"
+			data-bi-name="intopic toc"
+			aria-label="In this article"
+		>
+			<h3>In this article</h3>
+		</nav>
+	
+				<!-- Feedback -->
+				
+		<section
+			id="ms--site-user-feedback-right-rail"
+			class="font-size-sm display-none-print"
+			data-test-id="site-user-feedback-right-rail"
+			data-bi-name="site-feedback-right-rail"
+		>
+			<div class="display-flex flex-wrap-wrap align-items-center">
+				<p class="font-weight-semibold margin-xxs margin-left-none">
+					Was this page helpful?
+				</p>
+				<div class="display-flex flex-wrap-nowrap">
+					<button
+						class="thumb-rating-button like inner-focus"
+						data-test-id="right-rail-rating-yes"
+						data-binary-rating-response="rating-yes"
+						type="button"
+						title="This article is helpful"
+						aria-label="This article is helpful"
+						data-bi-name="button-rating-yes"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-like"></span>
+						</span>
+					</button>
+					<button
+						class="thumb-rating-button dislike inner-focus"
+						id="right-rail-no-button"
+						hidden
+						data-test-id="right-rail-rating-no"
+						data-binary-rating-response="rating-no"
+						type="button"
+						title="This article is not helpful"
+						aria-label="This article is not helpful"
+						data-bi-name="button-rating-no"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-dislike"></span>
+						</span>
+					</button>
+					<details class="popover popover-right" id="help-popover" data-test-id="feedback-popover">
+						<summary
+							tabindex="0"
+							class="thumb-rating-button dislike inner-focus"
+							data-test-id="details-right-rail-rating-no"
+							data-binary-rating-response="rating-no"
+							title="This article is not helpful"
+							aria-label="This article is not helpful"
+							data-bi-name="button-rating-no"
+							aria-pressed="false"
+							data-bi-an="feedback-unhelpful-popover"
+						>
+							<span class="icon" aria-hidden="true">
+								<span class="docon docon-dislike"></span>
+							</span>
+						</summary>
+						<div
+							class="popover-content width-200 width-300-tablet"
+							role="dialog"
+							aria-labelledby="popover-heading-right-rail"
+							aria-describedby="popover-description-right-rail"
+						>
+							<p
+								id="popover-heading-right-rail"
+								class="font-size-lg margin-bottom-xxs font-weight-semibold"
+							>
+								Need help with this topic?
+							</p>
+							<p id="popover-description-right-rail" class="font-size-sm margin-bottom-xs">
+								Want to try using Ask Learn to clarify or guide you through this topic?
+							</p>
+							
+		<div class="buttons flex-direction-row flex-wrap justify-content-center gap-xxs">
+			<div>
+		<button
+			class="button button-sm border inner-focus display-none margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-test-id="ask-learn-assistant-modal-entry-mobile-feedback"
+			data-ask-learn-modal-entry-feedback
+			data-bi-an=feedback-unhelpful-popover
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-label="Ask Learn"
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+		</button>
+		<button
+			class="button button-sm display-inline-flex display-none-desktop flex-shrink-0 margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-modal-entry-tablet-feedback"
+			data-ask-learn-modal-entry-feedback
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+		<button
+			class="button button-sm display-none flex-shrink-0 display-inline-flex-desktop margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-flyout-entry-feedback"
+			data-ask-learn-flyout-entry-show-only
+			data-flyout-button="toggle"
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-controls="ask-learn-flyout"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+	</div>
+			<button
+				type="button"
+				class="button button-sm margin-right-xxs"
+				data-help-option="suggest-fix"
+				data-bi-name="feedback-suggest"
+				data-bi-an="feedback-unhelpful-popover"
+				data-test-id="suggest-fix"
+			>
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-feedback"></span>
+				</span>
+				<span> Suggest a fix? </span>
+			</button>
+		</div>
+	
+						</div>
+					</details>
+				</div>
+			</div>
+		</section>
+	
+			</div>
+		</div>
+	
+			  </aside> <section
+					id="layout-body-flyout"
+					class="layout-body-flyout "
+					data-bi-name="flyout"
+			  >
+					 <div
+	class="height-full border-left background-color-body-medium"
+	id="ask-learn-flyout"
+></div>
+			  </section> <div class="layout-body-footer " data-bi-name="layout-footer">
+		<footer
+			id="footer"
+			data-test-id="footer"
+			data-bi-name="footer"
+			class="footer-layout padding-xs padding-sm-desktop has-default-focus border-top"
+			role="contentinfo"
+		>
+			<div class="display-flex gap-xs flex-wrap-wrap is-full-height padding-right-lg-desktop">
+				
+		<a
+			data-mscc-ic="false"
+			href="#"
+			data-bi-name="select-locale"
+			class="locale-selector-link flex-shrink-0 button button-sm button-clear external-link-indicator"
+			id=""
+			title=""
+			><span class="icon" aria-hidden="true"
+				><span class="docon docon-world"></span></span
+			><span class="local-selector-link-text">en-us</span></a
+		>
+	 <div class="ccpa-privacy-link" data-ccpa-privacy-link hidden>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://aka.ms/yourcaliforniaprivacychoices"
+			data-bi-name="your-privacy-choices"
+			class="button button-sm button-clear flex-shrink-0 external-link-indicator"
+			id=""
+			title=""
+			>
+		<svg
+			xmlns="http://www.w3.org/2000/svg"
+			viewBox="0 0 30 14"
+			xml:space="preserve"
+			height="16"
+			width="43"
+			aria-hidden="true"
+			focusable="false"
+		>
+			<path
+				d="M7.4 12.8h6.8l3.1-11.6H7.4C4.2 1.2 1.6 3.8 1.6 7s2.6 5.8 5.8 5.8z"
+				style="fill-rule:evenodd;clip-rule:evenodd;fill:#fff"
+			></path>
+			<path
+				d="M22.6 0H7.4c-3.9 0-7 3.1-7 7s3.1 7 7 7h15.2c3.9 0 7-3.1 7-7s-3.2-7-7-7zm-21 7c0-3.2 2.6-5.8 5.8-5.8h9.9l-3.1 11.6H7.4c-3.2 0-5.8-2.6-5.8-5.8z"
+				style="fill-rule:evenodd;clip-rule:evenodd;fill:#06f"
+			></path>
+			<path
+				d="M24.6 4c.2.2.2.6 0 .8L22.5 7l2.2 2.2c.2.2.2.6 0 .8-.2.2-.6.2-.8 0l-2.2-2.2-2.2 2.2c-.2.2-.6.2-.8 0-.2-.2-.2-.6 0-.8L20.8 7l-2.2-2.2c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0l2.2 2.2L23.8 4c.2-.2.6-.2.8 0z"
+				style="fill:#fff"
+			></path>
+			<path
+				d="M12.7 4.1c.2.2.3.6.1.8L8.6 9.8c-.1.1-.2.2-.3.2-.2.1-.5.1-.7-.1L5.4 7.7c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0L8 8.6l3.8-4.5c.2-.2.6-.2.9 0z"
+				style="fill:#06f"
+			></path>
+		</svg>
+	
+			<span>Your Privacy Choices</span></a
+		>
+	
+	</div>
+				<div class="flex-shrink-0">
+		<div class="dropdown has-caret-up">
+			<button
+				data-test-id="theme-selector-button"
+				class="dropdown-trigger button button-clear button-sm inner-focus theme-dropdown-trigger"
+				aria-controls="{{ themeMenuId }}"
+				aria-haspopup="true"
+				aria-expanded="false"
+				data-bi-name="theme"
+			>
+				<span class="icon" aria-hidden="true"><span class="docon docon-sun"></span></span>
+				<span>Theme</span>
+				<span class="icon expanded-indicator" aria-hidden="true">
+					<span class="docon docon-chevron-down-light"></span>
+				</span>
+			</button>
+			<div class="dropdown-menu" id="{{ themeMenuId }}" role="menu">
+				<ul class="theme-selector padding-xxs" data-test-id="theme-dropdown-menu" role="none">
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="light"
+							tabindex="-1"
+						>
+							<span class="theme-light margin-right-xxs">
+								<span
+									class="theme-selector-icon border display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> Light </span>
+						</button>
+					</li>
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="dark"
+							tabindex="-1"
+						>
+							<span class="theme-dark margin-right-xxs">
+								<span
+									class="border theme-selector-icon display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> Dark </span>
+						</button>
+					</li>
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="high-contrast"
+							tabindex="-1"
+						>
+							<span class="theme-high-contrast margin-right-xxs">
+								<span
+									class="border theme-selector-icon display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> High contrast </span>
+						</button>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+			</div>
+			<ul class="links" data-bi-name="footerlinks">
+				<li class="manage-cookies-holder" hidden=""></li>
+				<li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/principles-for-ai-generated-content"
+			data-bi-name="aiDisclaimer"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>AI Disclaimer</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/previous-versions/"
+			data-bi-name="archivelink"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Previous Versions</a
+		>
+	
+	</li> <li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://techcommunity.microsoft.com/t5/microsoft-learn-blog/bg-p/MicrosoftLearnBlog"
+			data-bi-name="bloglink"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Blog</a
+		>
+	
+	</li> <li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/contribute"
+			data-bi-name="contributorGuide"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Contribute</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://go.microsoft.com/fwlink/?LinkId=521839"
+			data-bi-name="privacy"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Privacy</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://go.microsoft.com/fwlink/?linkid=2259814"
+			data-bi-name="consumer-health-privacy"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Consumer Health Privacy</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/legal/termsofuse"
+			data-bi-name="termsofuse"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Terms of Use</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://www.microsoft.com/legal/intellectualproperty/Trademarks/"
+			data-bi-name="trademarks"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Trademarks</a
+		>
+	
+	</li>
+				<li>&copy; Microsoft 2026</li>
+			</ul>
+		</footer>
+	</footer>
+			<noscript><img src="https://learn.microsoft.com/akam/13/pixel_40779f13?a=dD00YjRjYjExNDg1ODNlM2Q4Yjc0YzVmM2FhOWI0MjVlNmI4NTI2Y2FmJmpzPW9mZg==" style="visibility: hidden; position: absolute; left: -999px; top: -999px;" /></noscript></body>
+		</html>

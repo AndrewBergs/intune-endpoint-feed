@@ -1,0 +1,6012 @@
+{
+  "schema_version": 1,
+  "vendors": {
+    "microsoft": {
+      "source_url": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
+      "fqdn": [
+        "*.aria.microsoft.com",
+        "*.delivery.mp.microsoft.com",
+        "*.dl.delivery.mp.microsoft.com",
+        "*.dm.microsoft.com",
+        "*.do.dsp.mp.microsoft.com",
+        "*.events.data.microsoft.com",
+        "*.gov.teams.microsoft.us",
+        "*.manage.microsoft.com",
+        "*.monitor.azure.com",
+        "*.notify.windows.com",
+        "*.officeconfig.msocdn.com",
+        "*.powershellgallery.com",
+        "*.prod.do.dsp.mp.microsoft.com",
+        "*.s-microsoft.com",
+        "*.support.services.microsoft.com",
+        "*.trouter.communication.microsoft.com",
+        "*.trouter.communications.svc.cloud.microsoft",
+        "*.trouter.teams.microsoft.com",
+        "*.update.microsoft.com",
+        "*.webpubsub.azure.com",
+        "*.windowsupdate.com",
+        "*.wns.windows.com",
+        "aadcdn.msauth.net",
+        "aadcdn.msftauth.net",
+        "aam-content-cdn.manage.microsoft.com",
+        "account.live.com",
+        "adl.windows.com",
+        "aka.ms",
+        "alcdn.msauth.net",
+        "amsua0101-remoteassistservice-pubsub.webpubsub.azure.com",
+        "amsua0101lmsas.blob.core.windows.net",
+        "amsua0102lmsas.blob.core.windows.net",
+        "amsua0201lmsas.blob.core.windows.net",
+        "amsua0202lmsas.blob.core.windows.net",
+        "amsua0401lmsas.blob.core.windows.net",
+        "amsua0402lmsas.blob.core.windows.net",
+        "amsua0501lmsas.blob.core.windows.net",
+        "amsua0502lmsas.blob.core.windows.net",
+        "amsua0601lmsas.blob.core.windows.net",
+        "amsua0602lmsas.blob.core.windows.net",
+        "amsua0701lmsas.blob.core.windows.net",
+        "amsua0702lmsas.blob.core.windows.net",
+        "amsua0801lmsas.blob.core.windows.net",
+        "amsua0901lmsas.blob.core.windows.net",
+        "amsua0902lmsas.blob.core.windows.net",
+        "amsub0101lmsas.blob.core.windows.net",
+        "amsub0102lmsas.blob.core.windows.net",
+        "amsub0201lmsas.blob.core.windows.net",
+        "amsub0202lmsas.blob.core.windows.net",
+        "amsub0301lmsas.blob.core.windows.net",
+        "amsub0302lmsas.blob.core.windows.net",
+        "amsub0501lmsas.blob.core.windows.net",
+        "amsub0502lmsas.blob.core.windows.net",
+        "amsub0601lmsas.blob.core.windows.net",
+        "amsub0701lmsas.blob.core.windows.net",
+        "amsub0801lmsas.blob.core.windows.net",
+        "amsub0901lmsas.blob.core.windows.net",
+        "amsuc0101lmsas.blob.core.windows.net",
+        "amsuc0201lmsas.blob.core.windows.net",
+        "amsuc0301lmsas.blob.core.windows.net",
+        "amsuc0501lmsas.blob.core.windows.net",
+        "amsuc0601lmsas.blob.core.windows.net",
+        "amsud0101lmsas.blob.core.windows.net",
+        "amsuin01lmsas.blob.core.windows.net",
+        "api.flightproxy.skype.com",
+        "browser.pipe.aria.microsoft.com",
+        "c.s-microsoft.com",
+        "cdn.oneget.org",
+        "cdn.storeedgefd.dsx.mp.microsoft.com",
+        "certauth.enterpriseregistration.windows.net",
+        "clientconfig.passport.net",
+        "config.edge.skype.com",
+        "config.office.com",
+        "displaycatalog.mp.microsoft.com",
+        "dl.delivery.mp.microsoft.com",
+        "ecs.communication.microsoft.com",
+        "ecs.office.com",
+        "edge.microsoft.com",
+        "edge.skype.com",
+        "ekcert.spserv.microsoft.com",
+        "ekop.intel.com",
+        "enterpriseenrollment.manage.microsoft.com",
+        "enterpriseregistration.windows.net",
+        "fd.api.orgmsg.microsoft.com",
+        "ftpm.amd.com",
+        "gcc.relay.remotehelp.microsoft.com",
+        "gcc.remotehelp.microsoft.com",
+        "go.microsoft.com",
+        "graph.microsoft.com",
+        "graph.windows.net",
+        "imeswda-afd-hotfix.manage.microsoft.com",
+        "imeswda-afd-primary.manage.microsoft.com",
+        "imeswda-afd-secondary.manage.microsoft.com",
+        "imeswdb-afd-hotfix.manage.microsoft.com",
+        "imeswdb-afd-primary.manage.microsoft.com",
+        "imeswdb-afd-secondary.manage.microsoft.com",
+        "imeswdc-afd-hotfix.manage.microsoft.com",
+        "imeswdc-afd-primary.manage.microsoft.com",
+        "imeswdc-afd-secondary.manage.microsoft.com",
+        "intunecdnpeasd.manage.microsoft.com",
+        "intunemaape1.eus.attest.azure.net",
+        "intunemaape10.weu.attest.azure.net",
+        "intunemaape11.weu.attest.azure.net",
+        "intunemaape12.weu.attest.azure.net",
+        "intunemaape13.jpe.attest.azure.net",
+        "intunemaape17.jpe.attest.azure.net",
+        "intunemaape18.jpe.attest.azure.net",
+        "intunemaape19.jpe.attest.azure.net",
+        "intunemaape2.eus2.attest.azure.net",
+        "intunemaape3.cus.attest.azure.net",
+        "intunemaape4.wus.attest.azure.net",
+        "intunemaape5.scus.attest.azure.net",
+        "intunemaape6.ncus.attest.azure.net",
+        "intunemaape7.neu.attest.azure.net",
+        "intunemaape8.neu.attest.azure.net",
+        "intunemaape9.neu.attest.azure.net",
+        "js.monitor.azure.com",
+        "licensing.mp.microsoft.com",
+        "login.live.com",
+        "login.microsoftonline.com",
+        "macsidecar.manage.microsoft.com",
+        "macsidecarap.manage.microsoft.com",
+        "macsidecareu.manage.microsoft.com",
+        "manage.microsoft.com",
+        "mmcswdc01.blob.core.windows.net",
+        "mmcswdc02.blob.core.windows.net",
+        "purchase.md.mp.microsoft.com",
+        "remoteassistance.support.services.microsoft.com",
+        "remoteassistanceprodacs.communication.azure.com",
+        "remoteassistanceprodacseu.communication.azure.com",
+        "remoteassistanceweb-gcc.usgov.communication.azure.us",
+        "remoteassistanceweb.usgov.communication.azure.us",
+        "remotehelp.microsoft.com",
+        "ris.prod.api.personalization.ideas.microsoft.com",
+        "sin.notify.windows.com",
+        "sinwns1011421.wns.windows.com",
+        "storeedgefd.dsx.mp.microsoft.com",
+        "swda01-mscdn.manage.microsoft.com",
+        "swda02-mscdn.manage.microsoft.com",
+        "swdb01-mscdn.manage.microsoft.com",
+        "swdb02-mscdn.manage.microsoft.com",
+        "swdc01-mscdn.manage.microsoft.com",
+        "swdc02-mscdn.manage.microsoft.com",
+        "swdd01-mscdn.manage.microsoft.com",
+        "swdd02-mscdn.manage.microsoft.com",
+        "swdin01-mscdn.manage.microsoft.com",
+        "swdin02-mscdn.manage.microsoft.com",
+        "teams.microsoft.com",
+        "time.windows.com",
+        "tsfe.trafficshaping.dsp.mp.microsoft.com",
+        "v10c.events.data.microsoft.com",
+        "wcpstatic.microsoft.com",
+        "windowsphone.com"
+      ],
+      "domains": [
+        "aadcdn.msauth.net",
+        "aadcdn.msftauth.net",
+        "aam-content-cdn.manage.microsoft.com",
+        "account.live.com",
+        "adl.windows.com",
+        "aka.ms",
+        "alcdn.msauth.net",
+        "amsua0101-remoteassistservice-pubsub.webpubsub.azure.com",
+        "amsua0101lmsas.blob.core.windows.net",
+        "amsua0102lmsas.blob.core.windows.net",
+        "amsua0201lmsas.blob.core.windows.net",
+        "amsua0202lmsas.blob.core.windows.net",
+        "amsua0401lmsas.blob.core.windows.net",
+        "amsua0402lmsas.blob.core.windows.net",
+        "amsua0501lmsas.blob.core.windows.net",
+        "amsua0502lmsas.blob.core.windows.net",
+        "amsua0601lmsas.blob.core.windows.net",
+        "amsua0602lmsas.blob.core.windows.net",
+        "amsua0701lmsas.blob.core.windows.net",
+        "amsua0702lmsas.blob.core.windows.net",
+        "amsua0801lmsas.blob.core.windows.net",
+        "amsua0901lmsas.blob.core.windows.net",
+        "amsua0902lmsas.blob.core.windows.net",
+        "amsub0101lmsas.blob.core.windows.net",
+        "amsub0102lmsas.blob.core.windows.net",
+        "amsub0201lmsas.blob.core.windows.net",
+        "amsub0202lmsas.blob.core.windows.net",
+        "amsub0301lmsas.blob.core.windows.net",
+        "amsub0302lmsas.blob.core.windows.net",
+        "amsub0501lmsas.blob.core.windows.net",
+        "amsub0502lmsas.blob.core.windows.net",
+        "amsub0601lmsas.blob.core.windows.net",
+        "amsub0701lmsas.blob.core.windows.net",
+        "amsub0801lmsas.blob.core.windows.net",
+        "amsub0901lmsas.blob.core.windows.net",
+        "amsuc0101lmsas.blob.core.windows.net",
+        "amsuc0201lmsas.blob.core.windows.net",
+        "amsuc0301lmsas.blob.core.windows.net",
+        "amsuc0501lmsas.blob.core.windows.net",
+        "amsuc0601lmsas.blob.core.windows.net",
+        "amsud0101lmsas.blob.core.windows.net",
+        "amsuin01lmsas.blob.core.windows.net",
+        "api.flightproxy.skype.com",
+        "aria.microsoft.com",
+        "browser.pipe.aria.microsoft.com",
+        "c.s-microsoft.com",
+        "cdn.oneget.org",
+        "cdn.storeedgefd.dsx.mp.microsoft.com",
+        "certauth.enterpriseregistration.windows.net",
+        "clientconfig.passport.net",
+        "config.edge.skype.com",
+        "config.office.com",
+        "delivery.mp.microsoft.com",
+        "displaycatalog.mp.microsoft.com",
+        "dl.delivery.mp.microsoft.com",
+        "dm.microsoft.com",
+        "do.dsp.mp.microsoft.com",
+        "ecs.communication.microsoft.com",
+        "ecs.office.com",
+        "edge.microsoft.com",
+        "edge.skype.com",
+        "ekcert.spserv.microsoft.com",
+        "ekop.intel.com",
+        "enterpriseenrollment.manage.microsoft.com",
+        "enterpriseregistration.windows.net",
+        "events.data.microsoft.com",
+        "fd.api.orgmsg.microsoft.com",
+        "ftpm.amd.com",
+        "gcc.relay.remotehelp.microsoft.com",
+        "gcc.remotehelp.microsoft.com",
+        "go.microsoft.com",
+        "gov.teams.microsoft.us",
+        "graph.microsoft.com",
+        "graph.windows.net",
+        "imeswda-afd-hotfix.manage.microsoft.com",
+        "imeswda-afd-primary.manage.microsoft.com",
+        "imeswda-afd-secondary.manage.microsoft.com",
+        "imeswdb-afd-hotfix.manage.microsoft.com",
+        "imeswdb-afd-primary.manage.microsoft.com",
+        "imeswdb-afd-secondary.manage.microsoft.com",
+        "imeswdc-afd-hotfix.manage.microsoft.com",
+        "imeswdc-afd-primary.manage.microsoft.com",
+        "imeswdc-afd-secondary.manage.microsoft.com",
+        "intunecdnpeasd.manage.microsoft.com",
+        "intunemaape1.eus.attest.azure.net",
+        "intunemaape10.weu.attest.azure.net",
+        "intunemaape11.weu.attest.azure.net",
+        "intunemaape12.weu.attest.azure.net",
+        "intunemaape13.jpe.attest.azure.net",
+        "intunemaape17.jpe.attest.azure.net",
+        "intunemaape18.jpe.attest.azure.net",
+        "intunemaape19.jpe.attest.azure.net",
+        "intunemaape2.eus2.attest.azure.net",
+        "intunemaape3.cus.attest.azure.net",
+        "intunemaape4.wus.attest.azure.net",
+        "intunemaape5.scus.attest.azure.net",
+        "intunemaape6.ncus.attest.azure.net",
+        "intunemaape7.neu.attest.azure.net",
+        "intunemaape8.neu.attest.azure.net",
+        "intunemaape9.neu.attest.azure.net",
+        "js.monitor.azure.com",
+        "licensing.mp.microsoft.com",
+        "login.live.com",
+        "login.microsoftonline.com",
+        "macsidecar.manage.microsoft.com",
+        "macsidecarap.manage.microsoft.com",
+        "macsidecareu.manage.microsoft.com",
+        "manage.microsoft.com",
+        "mmcswdc01.blob.core.windows.net",
+        "mmcswdc02.blob.core.windows.net",
+        "monitor.azure.com",
+        "notify.windows.com",
+        "officeconfig.msocdn.com",
+        "powershellgallery.com",
+        "prod.do.dsp.mp.microsoft.com",
+        "purchase.md.mp.microsoft.com",
+        "remoteassistance.support.services.microsoft.com",
+        "remoteassistanceprodacs.communication.azure.com",
+        "remoteassistanceprodacseu.communication.azure.com",
+        "remoteassistanceweb-gcc.usgov.communication.azure.us",
+        "remoteassistanceweb.usgov.communication.azure.us",
+        "remotehelp.microsoft.com",
+        "ris.prod.api.personalization.ideas.microsoft.com",
+        "s-microsoft.com",
+        "sin.notify.windows.com",
+        "sinwns1011421.wns.windows.com",
+        "storeedgefd.dsx.mp.microsoft.com",
+        "support.services.microsoft.com",
+        "swda01-mscdn.manage.microsoft.com",
+        "swda02-mscdn.manage.microsoft.com",
+        "swdb01-mscdn.manage.microsoft.com",
+        "swdb02-mscdn.manage.microsoft.com",
+        "swdc01-mscdn.manage.microsoft.com",
+        "swdc02-mscdn.manage.microsoft.com",
+        "swdd01-mscdn.manage.microsoft.com",
+        "swdd02-mscdn.manage.microsoft.com",
+        "swdin01-mscdn.manage.microsoft.com",
+        "swdin02-mscdn.manage.microsoft.com",
+        "teams.microsoft.com",
+        "time.windows.com",
+        "trouter.communication.microsoft.com",
+        "trouter.communications.svc.cloud.microsoft",
+        "trouter.teams.microsoft.com",
+        "tsfe.trafficshaping.dsp.mp.microsoft.com",
+        "update.microsoft.com",
+        "v10c.events.data.microsoft.com",
+        "wcpstatic.microsoft.com",
+        "webpubsub.azure.com",
+        "windowsphone.com",
+        "windowsupdate.com",
+        "wns.windows.com"
+      ],
+      "ip": [
+        "4.145.74.224/27",
+        "4.150.254.64/27",
+        "4.154.145.224/27",
+        "4.200.254.32/27",
+        "4.207.244.0/27",
+        "4.213.25.64/27",
+        "4.213.86.128/25",
+        "4.216.205.32/27",
+        "4.237.143.128/25",
+        "13.67.13.176/28",
+        "13.67.15.128/27",
+        "13.69.67.224/28",
+        "13.69.231.128/28",
+        "13.70.78.128/28",
+        "13.70.79.128/27",
+        "13.74.111.192/27",
+        "13.77.53.176/28",
+        "13.86.221.176/28",
+        "13.89.174.240/28",
+        "13.89.175.192/28",
+        "13.107.219.0/24",
+        "13.107.227.0/24",
+        "13.107.228.0/23",
+        "20.37.153.0/24",
+        "20.37.192.128/25",
+        "20.38.81.0/24",
+        "20.41.1.0/24",
+        "20.42.1.0/24",
+        "20.42.130.0/24",
+        "20.42.224.128/25",
+        "20.43.129.0/24",
+        "20.44.19.224/27",
+        "20.91.147.72/29",
+        "20.168.189.128/27",
+        "20.189.172.160/27",
+        "20.189.229.0/25",
+        "20.191.167.0/25",
+        "20.192.159.40/29",
+        "20.192.174.216/29",
+        "20.199.207.192/28",
+        "20.204.193.10/31",
+        "20.204.193.12/30",
+        "20.204.194.128/31",
+        "20.208.149.192/27",
+        "20.208.157.128/27",
+        "20.214.131.176/29",
+        "40.67.121.224/27",
+        "40.70.151.32/28",
+        "40.71.14.96/28",
+        "40.74.25.0/24",
+        "40.78.245.240/28",
+        "40.78.247.128/27",
+        "40.79.197.64/27",
+        "40.79.197.96/28",
+        "40.80.180.208/28",
+        "40.80.180.224/27",
+        "40.80.184.128/25",
+        "40.82.248.224/28",
+        "40.82.249.128/25",
+        "40.84.70.128/25",
+        "40.119.8.128/25",
+        "48.218.252.128/25",
+        "52.150.137.0/25",
+        "52.162.111.96/28",
+        "52.168.116.128/27",
+        "52.182.141.192/27",
+        "52.236.189.96/27",
+        "52.240.244.160/27",
+        "57.151.0.192/27",
+        "57.153.235.0/25",
+        "57.154.140.128/25",
+        "57.154.195.0/25",
+        "57.155.45.128/25",
+        "68.218.134.96/27",
+        "74.224.214.64/27",
+        "74.241.231.0/25",
+        "74.242.35.0/25",
+        "74.242.184.128/25",
+        "104.46.162.96/27",
+        "104.208.197.64/27",
+        "150.171.97.0/24",
+        "172.160.217.160/27",
+        "172.201.237.160/27",
+        "172.202.86.192/27",
+        "172.205.63.0/25",
+        "172.208.170.0/25",
+        "172.212.214.0/25",
+        "172.215.131.0/27",
+        "2620:1ec:40::/48",
+        "2620:1ec:49::/48",
+        "2620:1ec:4a::/47"
+      ],
+      "endpoints": [
+        {
+          "host": "*.aria.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.delivery.mp.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.dl.delivery.mp.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.dm.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.do.dsp.mp.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.events.data.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.gov.teams.microsoft.us",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.monitor.azure.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.notify.windows.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.officeconfig.msocdn.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.powershellgallery.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.prod.do.dsp.mp.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.s-microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.support.services.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.trouter.communication.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.trouter.communications.svc.cloud.microsoft",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.trouter.teams.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.update.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.webpubsub.azure.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.windowsupdate.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "*.wns.windows.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "aadcdn.msauth.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "aadcdn.msftauth.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "aam-content-cdn.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "account.live.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "adl.windows.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "aka.ms",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "alcdn.msauth.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0101-remoteassistservice-pubsub.webpubsub.azure.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0101lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0102lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0201lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0202lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0401lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0402lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0501lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0502lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0601lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0602lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0701lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0702lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0801lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0901lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsua0902lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0101lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0102lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0201lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0202lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0301lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0302lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0501lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0502lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0601lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0701lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0801lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsub0901lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsuc0101lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsuc0201lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsuc0301lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsuc0501lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsuc0601lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsud0101lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "amsuin01lmsas.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "api.flightproxy.skype.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "browser.pipe.aria.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "c.s-microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "cdn.oneget.org",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "cdn.storeedgefd.dsx.mp.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "certauth.enterpriseregistration.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "clientconfig.passport.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "config.edge.skype.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "config.office.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "displaycatalog.mp.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "dl.delivery.mp.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "ecs.communication.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "ecs.office.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "edge.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "edge.skype.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "ekcert.spserv.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "ekop.intel.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "enterpriseenrollment.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "enterpriseregistration.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "fd.api.orgmsg.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "ftpm.amd.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "gcc.relay.remotehelp.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "gcc.remotehelp.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "go.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "graph.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "custom"
+        },
+        {
+          "host": "graph.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "imeswda-afd-hotfix.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "imeswda-afd-primary.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "imeswda-afd-secondary.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "imeswdb-afd-hotfix.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "imeswdb-afd-primary.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "imeswdb-afd-secondary.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "imeswdc-afd-hotfix.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "imeswdc-afd-primary.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "imeswdc-afd-secondary.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunecdnpeasd.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape1.eus.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape10.weu.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape11.weu.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape12.weu.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape13.jpe.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape17.jpe.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape18.jpe.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape19.jpe.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape2.eus2.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape3.cus.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape4.wus.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape5.scus.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape6.ncus.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape7.neu.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape8.neu.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "intunemaape9.neu.attest.azure.net",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "js.monitor.azure.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "licensing.mp.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "login.live.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "login.microsoftonline.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "macsidecar.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "macsidecarap.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "macsidecareu.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "mmcswdc01.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "mmcswdc02.blob.core.windows.net",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "purchase.md.mp.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "remoteassistance.support.services.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "remoteassistanceprodacs.communication.azure.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "remoteassistanceprodacseu.communication.azure.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "remoteassistanceweb-gcc.usgov.communication.azure.us",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "remoteassistanceweb.usgov.communication.azure.us",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "remotehelp.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "ris.prod.api.personalization.ideas.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "sin.notify.windows.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "sinwns1011421.wns.windows.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "storeedgefd.dsx.mp.microsoft.com",
+          "type": "fqdn",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "swda01-mscdn.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "swda02-mscdn.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "swdb01-mscdn.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "swdb02-mscdn.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "swdc01-mscdn.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "swdc02-mscdn.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "swdd01-mscdn.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "swdd02-mscdn.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "swdin01-mscdn.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "swdin02-mscdn.manage.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "teams.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "time.windows.com",
+          "type": "fqdn",
+          "ports": [
+            "123"
+          ],
+          "protocols": [
+            "UDP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "tsfe.trafficshaping.dsp.mp.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "v10c.events.data.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "wcpstatic.microsoft.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "windowsphone.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "104.208.197.64/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "104.46.162.96/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.107.219.0/24",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.107.227.0/24",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.107.228.0/23",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.67.13.176/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.67.15.128/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.69.231.128/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.69.67.224/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.70.78.128/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.70.79.128/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.74.111.192/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.77.53.176/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.86.221.176/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.89.174.240/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "13.89.175.192/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "150.171.97.0/24",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "172.160.217.160/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "172.201.237.160/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "172.202.86.192/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "172.205.63.0/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "172.208.170.0/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "172.212.214.0/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "172.215.131.0/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.168.189.128/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.189.172.160/27",
+          "type": "ip",
+          "ports": [],
+          "protocols": [],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.189.229.0/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.191.167.0/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.192.159.40/29",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.192.174.216/29",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.199.207.192/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.204.193.10/31",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.204.193.12/30",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.204.194.128/31",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.208.149.192/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.208.157.128/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.214.131.176/29",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.37.153.0/24",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.37.192.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.38.81.0/24",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.41.1.0/24",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.42.1.0/24",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.42.130.0/24",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.42.224.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.43.129.0/24",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.44.19.224/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "20.91.147.72/29",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "2620:1ec:40::/48",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "2620:1ec:49::/48",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "2620:1ec:4a::/47",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "4.145.74.224/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "4.150.254.64/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "4.154.145.224/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "4.200.254.32/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "4.207.244.0/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "4.213.25.64/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "4.213.86.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "4.216.205.32/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "4.237.143.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.119.8.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.67.121.224/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.70.151.32/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.71.14.96/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.74.25.0/24",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.78.245.240/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.78.247.128/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.79.197.64/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.79.197.96/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.80.180.208/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.80.180.224/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.80.184.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.82.248.224/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.82.249.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "40.84.70.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "48.218.252.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "52.150.137.0/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "52.162.111.96/28",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "52.168.116.128/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "52.182.141.192/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "52.236.189.96/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "52.240.244.160/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "57.151.0.192/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "57.153.235.0/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "57.154.140.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "57.154.195.0/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "57.155.45.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "68.218.134.96/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "74.224.214.64/27",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "74.241.231.0/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "74.242.184.128/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        },
+        {
+          "host": "74.242.35.0/25",
+          "type": "ip",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "microsoft"
+        }
+      ]
+    },
+    "apple": {
+      "source_url": "https://support.apple.com/en-us/101555",
+      "fqdn": [
+        "*.appattest.apple.com",
+        "*.apple-cloudkit.com",
+        "*.apple-dns.net",
+        "*.apple-livephotoskit.com",
+        "*.apple-mapkit.com",
+        "*.apps-marketplace.apple.com",
+        "*.apps.apple.com",
+        "*.apzones.com",
+        "*.business.apple.com",
+        "*.cdn-apple.com",
+        "*.gc.apple.com",
+        "*.icloud-content.com",
+        "*.icloud.apple.com",
+        "*.icloud.com",
+        "*.icloud.com.cn",
+        "*.itunes.apple.com",
+        "*.iwork.apple.com",
+        "*.mzstatic.com",
+        "*.push.apple.com",
+        "*.school.apple.com",
+        "*.smoot.apple.com",
+        "*.vertexsmb.com",
+        "account.apple.com",
+        "albert.apple.com",
+        "api-business.apple.com",
+        "api-school.apple.com",
+        "api.apple-cloudkit.com",
+        "api.edu.apple.com",
+        "api.ent.apple.com",
+        "app-site-association.cdn-apple.com",
+        "app-site-association.networking.apple",
+        "appldnld.apple.com",
+        "appldnld.apple.com.edgesuite.net",
+        "apple-native-relay.apple.com",
+        "apple-relay.apple.com",
+        "apple-relay.cloudflare.com",
+        "apple-relay.fastly-edge.com",
+        "appleid.cdn-apple.com",
+        "audiocontentdownload.apple.com",
+        "axm-adm-enroll.apple.com",
+        "axm-adm-mdm.apple.com",
+        "axm-adm-scep.apple.com",
+        "axm-app.apple.com",
+        "axm-servicediscovery.apple.com",
+        "bpapi.apple.com",
+        "captive.apple.com",
+        "certs.apple.com",
+        "cls-ingest.itunes.apple.com",
+        "cls-iosclient.itunes.apple.com",
+        "configuration.apple.com",
+        "cp4.cloudflare.com",
+        "crl.apple.com",
+        "crl3.digicert.com",
+        "crl4.digicert.com",
+        "cssubmissions.apple.com",
+        "deviceenrollment.apple.com",
+        "deviceservices-external.apple.com",
+        "devimages-cdn.apple.com",
+        "diagassets.apple.com",
+        "doh.dns.apple.com",
+        "download.developer.apple.com",
+        "fba.apple.com",
+        "fcs-keys-pub-prod.cdn-apple.com",
+        "gateway.icloud.com",
+        "gdmf-ados.apple.com",
+        "gdmf.apple.com",
+        "gg.apple.com",
+        "gs.apple.com",
+        "gsa.apple.com",
+        "gsra.apple.com",
+        "guzzoni.apple.com",
+        "humb.apple.com",
+        "icons.axm-usercontent-apple.com",
+        "identity.apple.com",
+        "idmsa.apple.com",
+        "idv-prod1.apple.com",
+        "idv.cdn-apple.com",
+        "ig.apple.com",
+        "iphonesubmissions.apple.com",
+        "iprofiles.apple.com",
+        "itunes.apple.com",
+        "itunes.com",
+        "lcdn-locator.apple.com",
+        "lcdn-registration.apple.com",
+        "mask-api.icloud.com",
+        "mask-h2.icloud.com",
+        "mask.icloud.com",
+        "mdmenrollment.apple.com",
+        "mesu.apple.com",
+        "metrics.icloud.com",
+        "ocsp.apple.com",
+        "ocsp.digicert.cn",
+        "ocsp.digicert.com",
+        "ocsp2.apple.com",
+        "oscdn.apple.com",
+        "osrecovery.apple.com",
+        "pg-bootstrap.itunes.apple.com",
+        "play.itunes.apple.com",
+        "playground-assets-cdn.apple.com",
+        "playground-cdn.apple.com",
+        "pong.icloud.com",
+        "pos-device.apple.com",
+        "ppq.apple.com",
+        "probe.icloud.com",
+        "s.mzstatic.com",
+        "serverstatus.apple.com",
+        "setup.icloud.com",
+        "skl.apple.com",
+        "smp-device-content.apple.com",
+        "sq-device.apple.com",
+        "static.ips.apple.com",
+        "statici.icloud.com",
+        "suconfig.apple.com",
+        "swcdn.apple.com",
+        "swdist.apple.com",
+        "swdownload.apple.com",
+        "swscan.apple.com",
+        "sylvan.apple.com",
+        "tbsc.apple.com",
+        "time-ios.apple.com",
+        "time-macos.apple.com",
+        "time.apple.com",
+        "token.safebrowsing.apple",
+        "updates-http.cdn-apple.com",
+        "updates.cdn-apple.com",
+        "upload.appleschoolcontent.com",
+        "valid.apple.com",
+        "vpp.itunes.apple.com",
+        "wkms-public.apple.com",
+        "ws-ee-maidsvc.icloud.com",
+        "ws.school.apple.com",
+        "www.apple.com",
+        "xp-cdn.apple.com",
+        "xp.apple.com"
+      ],
+      "domains": [
+        "account.apple.com",
+        "albert.apple.com",
+        "api-business.apple.com",
+        "api-school.apple.com",
+        "api.apple-cloudkit.com",
+        "api.edu.apple.com",
+        "api.ent.apple.com",
+        "app-site-association.cdn-apple.com",
+        "app-site-association.networking.apple",
+        "appattest.apple.com",
+        "appldnld.apple.com",
+        "appldnld.apple.com.edgesuite.net",
+        "apple-cloudkit.com",
+        "apple-dns.net",
+        "apple-livephotoskit.com",
+        "apple-mapkit.com",
+        "apple-native-relay.apple.com",
+        "apple-relay.apple.com",
+        "apple-relay.cloudflare.com",
+        "apple-relay.fastly-edge.com",
+        "appleid.cdn-apple.com",
+        "apps-marketplace.apple.com",
+        "apps.apple.com",
+        "apzones.com",
+        "audiocontentdownload.apple.com",
+        "axm-adm-enroll.apple.com",
+        "axm-adm-mdm.apple.com",
+        "axm-adm-scep.apple.com",
+        "axm-app.apple.com",
+        "axm-servicediscovery.apple.com",
+        "bpapi.apple.com",
+        "business.apple.com",
+        "captive.apple.com",
+        "cdn-apple.com",
+        "certs.apple.com",
+        "cls-ingest.itunes.apple.com",
+        "cls-iosclient.itunes.apple.com",
+        "configuration.apple.com",
+        "cp4.cloudflare.com",
+        "crl.apple.com",
+        "crl3.digicert.com",
+        "crl4.digicert.com",
+        "cssubmissions.apple.com",
+        "deviceenrollment.apple.com",
+        "deviceservices-external.apple.com",
+        "devimages-cdn.apple.com",
+        "diagassets.apple.com",
+        "doh.dns.apple.com",
+        "download.developer.apple.com",
+        "fba.apple.com",
+        "fcs-keys-pub-prod.cdn-apple.com",
+        "gateway.icloud.com",
+        "gc.apple.com",
+        "gdmf-ados.apple.com",
+        "gdmf.apple.com",
+        "gg.apple.com",
+        "gs.apple.com",
+        "gsa.apple.com",
+        "gsra.apple.com",
+        "guzzoni.apple.com",
+        "humb.apple.com",
+        "icloud-content.com",
+        "icloud.apple.com",
+        "icloud.com",
+        "icloud.com.cn",
+        "icons.axm-usercontent-apple.com",
+        "identity.apple.com",
+        "idmsa.apple.com",
+        "idv-prod1.apple.com",
+        "idv.cdn-apple.com",
+        "ig.apple.com",
+        "iphonesubmissions.apple.com",
+        "iprofiles.apple.com",
+        "itunes.apple.com",
+        "itunes.com",
+        "iwork.apple.com",
+        "lcdn-locator.apple.com",
+        "lcdn-registration.apple.com",
+        "mask-api.icloud.com",
+        "mask-h2.icloud.com",
+        "mask.icloud.com",
+        "mdmenrollment.apple.com",
+        "mesu.apple.com",
+        "metrics.icloud.com",
+        "mzstatic.com",
+        "ocsp.apple.com",
+        "ocsp.digicert.cn",
+        "ocsp.digicert.com",
+        "ocsp2.apple.com",
+        "oscdn.apple.com",
+        "osrecovery.apple.com",
+        "pg-bootstrap.itunes.apple.com",
+        "play.itunes.apple.com",
+        "playground-assets-cdn.apple.com",
+        "playground-cdn.apple.com",
+        "pong.icloud.com",
+        "pos-device.apple.com",
+        "ppq.apple.com",
+        "probe.icloud.com",
+        "push.apple.com",
+        "s.mzstatic.com",
+        "school.apple.com",
+        "serverstatus.apple.com",
+        "setup.icloud.com",
+        "skl.apple.com",
+        "smoot.apple.com",
+        "smp-device-content.apple.com",
+        "sq-device.apple.com",
+        "static.ips.apple.com",
+        "statici.icloud.com",
+        "suconfig.apple.com",
+        "swcdn.apple.com",
+        "swdist.apple.com",
+        "swdownload.apple.com",
+        "swscan.apple.com",
+        "sylvan.apple.com",
+        "tbsc.apple.com",
+        "time-ios.apple.com",
+        "time-macos.apple.com",
+        "time.apple.com",
+        "token.safebrowsing.apple",
+        "updates-http.cdn-apple.com",
+        "updates.cdn-apple.com",
+        "upload.appleschoolcontent.com",
+        "valid.apple.com",
+        "vertexsmb.com",
+        "vpp.itunes.apple.com",
+        "wkms-public.apple.com",
+        "ws-ee-maidsvc.icloud.com",
+        "ws.school.apple.com",
+        "www.apple.com",
+        "xp-cdn.apple.com",
+        "xp.apple.com"
+      ],
+      "ip": [
+        "17.0.0.0/8",
+        "2403:300::/32",
+        "2620:149::/32",
+        "2a01:b740::/32"
+      ],
+      "endpoints": [
+        {
+          "host": "*.appattest.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.apple-cloudkit.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.apple-dns.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.apple-livephotoskit.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.apple-mapkit.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.apps-marketplace.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.apps.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.apzones.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.business.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.cdn-apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.gc.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.icloud-content.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.icloud.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.icloud.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.icloud.com.cn",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.itunes.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.iwork.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.mzstatic.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.push.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443",
+            "2197",
+            "5223"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.school.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.smoot.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "*.vertexsmb.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "account.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "albert.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "api-business.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "api-school.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "api.apple-cloudkit.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "api.edu.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "api.ent.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "app-site-association.cdn-apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "app-site-association.networking.apple",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "appldnld.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "appldnld.apple.com.edgesuite.net",
+          "type": "fqdn",
+          "ports": [
+            "80"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "apple-native-relay.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "apple-relay.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "apple-relay.cloudflare.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "apple-relay.fastly-edge.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "appleid.cdn-apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "audiocontentdownload.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "axm-adm-enroll.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "axm-adm-mdm.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "axm-adm-scep.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "axm-app.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "axm-servicediscovery.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "bpapi.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "captive.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "certs.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "cls-ingest.itunes.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "cls-iosclient.itunes.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "configuration.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "cp4.cloudflare.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "crl.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "crl3.digicert.com",
+          "type": "fqdn",
+          "ports": [
+            "80"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "crl4.digicert.com",
+          "type": "fqdn",
+          "ports": [
+            "80"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "cssubmissions.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "deviceenrollment.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "deviceservices-external.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "devimages-cdn.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "diagassets.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "doh.dns.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "download.developer.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "fba.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "fcs-keys-pub-prod.cdn-apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "gateway.icloud.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "gdmf-ados.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "gdmf.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "gg.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "gs.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "gsa.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "gsra.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "guzzoni.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "humb.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "icons.axm-usercontent-apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "identity.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "idmsa.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "idv-prod1.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "idv.cdn-apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "ig.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "iphonesubmissions.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "iprofiles.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "itunes.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "itunes.com",
+          "type": "fqdn",
+          "ports": [
+            "80"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "lcdn-locator.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "lcdn-registration.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "mask-api.icloud.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "mask-h2.icloud.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "mask.icloud.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "mdmenrollment.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "mesu.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "metrics.icloud.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "ocsp.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "ocsp.digicert.cn",
+          "type": "fqdn",
+          "ports": [
+            "80"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "ocsp.digicert.com",
+          "type": "fqdn",
+          "ports": [
+            "80"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "ocsp2.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "oscdn.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "osrecovery.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "pg-bootstrap.itunes.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "play.itunes.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "playground-assets-cdn.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "playground-cdn.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "pong.icloud.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "pos-device.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "ppq.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "probe.icloud.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "s.mzstatic.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "serverstatus.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "setup.icloud.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "skl.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "smp-device-content.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "sq-device.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "static.ips.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "statici.icloud.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "suconfig.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "swcdn.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "swdist.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "swdownload.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "swscan.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "sylvan.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "tbsc.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "time-ios.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "123"
+          ],
+          "protocols": [
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "time-macos.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "123"
+          ],
+          "protocols": [
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "time.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "123"
+          ],
+          "protocols": [
+            "UDP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "token.safebrowsing.apple",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "updates-http.cdn-apple.com",
+          "type": "fqdn",
+          "ports": [
+            "80"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "updates.cdn-apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "upload.appleschoolcontent.com",
+          "type": "fqdn",
+          "ports": [
+            "22"
+          ],
+          "protocols": [
+            "SSH"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "valid.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "vpp.itunes.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "wkms-public.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "ws-ee-maidsvc.icloud.com",
+          "type": "fqdn",
+          "ports": [
+            "80",
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "ws.school.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "www.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "xp-cdn.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "xp.apple.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "apple"
+        },
+        {
+          "host": "17.0.0.0/8",
+          "type": "ip",
+          "ports": [],
+          "protocols": [],
+          "source": "apple"
+        },
+        {
+          "host": "2403:300::/32",
+          "type": "ip",
+          "ports": [],
+          "protocols": [],
+          "source": "apple"
+        },
+        {
+          "host": "2620:149::/32",
+          "type": "ip",
+          "ports": [],
+          "protocols": [],
+          "source": "apple"
+        },
+        {
+          "host": "2a01:b740::/32",
+          "type": "ip",
+          "ports": [],
+          "protocols": [],
+          "source": "apple"
+        }
+      ]
+    },
+    "google": {
+      "source_url": "https://support.google.com/work/android/answer/10513641",
+      "fqdn": [
+        "*.ggpht.com",
+        "*.googleapis.com",
+        "*.gstatic.com",
+        "*.gvt1.com",
+        "*.gvt2.com",
+        "*.gvt3.com",
+        "accounts.google.com",
+        "alt1-mtalk.google.com",
+        "alt2-mtalk.google.com",
+        "alt3-mtalk.google.com",
+        "alt4-mtalk.google.com",
+        "alt5-mtalk.google.com",
+        "alt6-mtalk.google.com",
+        "alt7-mtalk.google.com",
+        "alt8-mtalk.google.com",
+        "android-safebrowsing.google.com",
+        "android.apis.google.com",
+        "android.com",
+        "android.googleapis.com",
+        "chromiumdash.appspot.com",
+        "clients1.google.com",
+        "clients2.google.com",
+        "clients3.google.com",
+        "clients4.google.com",
+        "clients5.google.com",
+        "clients6.google.com",
+        "connectivitycheck.android.com",
+        "connectivitycheck.gstatic.com",
+        "device-provisioning.googleapis.com",
+        "dl-ssl.google.com",
+        "dl.google.com",
+        "fcm-xmpp.googleapis.com",
+        "fcm.googleapis.com",
+        "firebaseinstallations.googleapis.com",
+        "firebaselogging.googleapis.com",
+        "gcm-http.googleapis.com",
+        "gcm-xmpp.googleapis.com",
+        "google-analytics.com",
+        "googleusercontent.com",
+        "m.google.com",
+        "mtalk-dev.google.com",
+        "mtalk-staging.google.com",
+        "mtalk.google.com",
+        "mtalk4.google.com",
+        "ota-cache1.googlezip.net",
+        "ota-cache3.googlezip.net",
+        "ota.googlezip.net",
+        "pki.google.com",
+        "play.google.com",
+        "safebrowsing.google.com",
+        "time.google.com",
+        "www.google.com"
+      ],
+      "domains": [
+        "accounts.google.com",
+        "alt1-mtalk.google.com",
+        "alt2-mtalk.google.com",
+        "alt3-mtalk.google.com",
+        "alt4-mtalk.google.com",
+        "alt5-mtalk.google.com",
+        "alt6-mtalk.google.com",
+        "alt7-mtalk.google.com",
+        "alt8-mtalk.google.com",
+        "android-safebrowsing.google.com",
+        "android.apis.google.com",
+        "android.com",
+        "android.googleapis.com",
+        "chromiumdash.appspot.com",
+        "clients1.google.com",
+        "clients2.google.com",
+        "clients3.google.com",
+        "clients4.google.com",
+        "clients5.google.com",
+        "clients6.google.com",
+        "connectivitycheck.android.com",
+        "connectivitycheck.gstatic.com",
+        "device-provisioning.googleapis.com",
+        "dl-ssl.google.com",
+        "dl.google.com",
+        "fcm-xmpp.googleapis.com",
+        "fcm.googleapis.com",
+        "firebaseinstallations.googleapis.com",
+        "firebaselogging.googleapis.com",
+        "gcm-http.googleapis.com",
+        "gcm-xmpp.googleapis.com",
+        "ggpht.com",
+        "google-analytics.com",
+        "googleapis.com",
+        "googleusercontent.com",
+        "gstatic.com",
+        "gvt1.com",
+        "gvt2.com",
+        "gvt3.com",
+        "m.google.com",
+        "mtalk-dev.google.com",
+        "mtalk-staging.google.com",
+        "mtalk.google.com",
+        "mtalk4.google.com",
+        "ota-cache1.googlezip.net",
+        "ota-cache3.googlezip.net",
+        "ota.googlezip.net",
+        "pki.google.com",
+        "play.google.com",
+        "safebrowsing.google.com",
+        "time.google.com",
+        "www.google.com"
+      ],
+      "ip": [
+        "8.8.4.0/24",
+        "8.8.8.0/24",
+        "8.35.200.0/21",
+        "8.230.128.0/17",
+        "8.231.0.0/19",
+        "8.234.0.0/23",
+        "8.234.18.0/23",
+        "8.236.0.0/17",
+        "8.236.128.0/20",
+        "8.236.160.0/19",
+        "8.237.128.0/19",
+        "34.0.228.0/22",
+        "34.0.232.0/21",
+        "34.1.64.0/18",
+        "34.2.64.0/21",
+        "34.2.72.0/22",
+        "34.2.78.0/23",
+        "34.2.80.0/20",
+        "34.2.112.0/20",
+        "34.3.0.0/23",
+        "34.3.3.0/24",
+        "34.3.4.0/24",
+        "34.3.8.0/21",
+        "34.3.16.0/20",
+        "34.3.48.0/20",
+        "34.3.64.0/21",
+        "34.3.72.0/22",
+        "34.3.112.0/20",
+        "34.4.0.0/20",
+        "34.4.20.0/22",
+        "34.4.101.0/24",
+        "34.4.112.0/20",
+        "34.4.193.0/24",
+        "34.4.194.0/23",
+        "34.5.16.0/20",
+        "34.5.32.0/19",
+        "34.5.64.0/18",
+        "34.5.128.0/17",
+        "34.13.64.0/22",
+        "34.13.80.0/20",
+        "34.13.96.0/20",
+        "34.34.192.0/20",
+        "34.34.208.0/21",
+        "34.34.224.0/19",
+        "34.43.0.0/16",
+        "34.50.128.0/20",
+        "34.52.0.0/17",
+        "34.64.0.0/19",
+        "34.96.0.0/18",
+        "34.98.0.0/18",
+        "34.98.136.0/21",
+        "34.98.144.0/20",
+        "34.98.160.0/19",
+        "34.98.192.0/18",
+        "34.99.0.0/16",
+        "34.100.0.0/17",
+        "34.101.0.0/20",
+        "34.101.16.0/23",
+        "34.101.19.0/24",
+        "34.101.28.0/22",
+        "34.103.0.0/16",
+        "34.104.0.0/20",
+        "34.104.16.0/21",
+        "34.104.24.0/23",
+        "34.104.26.0/24",
+        "34.104.28.0/22",
+        "34.104.32.0/20",
+        "34.104.48.0/24",
+        "34.104.53.0/24",
+        "34.104.54.0/23",
+        "34.109.0.0/16",
+        "34.110.0.0/17",
+        "34.114.0.0/15",
+        "34.116.8.0/21",
+        "34.116.16.0/20",
+        "34.116.32.0/19",
+        "34.118.208.0/20",
+        "34.118.224.0/20",
+        "34.119.0.0/16",
+        "34.124.64.0/19",
+        "34.124.96.0/20",
+        "34.126.0.0/18",
+        "34.126.224.0/19",
+        "34.127.128.0/20",
+        "34.127.144.0/21",
+        "34.127.152.0/22",
+        "34.127.176.0/24",
+        "34.127.181.0/24",
+        "34.127.182.0/23",
+        "34.127.192.0/18",
+        "34.128.0.0/22",
+        "34.128.8.0/21",
+        "34.128.16.0/20",
+        "34.128.38.0/23",
+        "34.128.40.0/23",
+        "34.128.50.0/23",
+        "34.128.56.0/23",
+        "34.128.192.0/20",
+        "34.128.240.0/20",
+        "34.143.0.0/18",
+        "34.143.72.0/21",
+        "34.143.80.0/20",
+        "34.143.96.0/19",
+        "34.144.0.0/17",
+        "34.144.128.0/19",
+        "34.144.160.0/21",
+        "34.144.168.0/22",
+        "34.152.70.0/23",
+        "34.152.82.0/23",
+        "34.152.88.0/21",
+        "34.152.99.0/24",
+        "34.152.128.0/17",
+        "34.153.0.0/20",
+        "34.153.34.0/23",
+        "34.153.36.0/23",
+        "34.153.39.0/24",
+        "34.153.56.0/23",
+        "34.153.60.0/23",
+        "34.153.64.0/18",
+        "34.153.226.0/23",
+        "34.153.228.0/23",
+        "34.153.231.0/24",
+        "34.153.248.0/23",
+        "34.157.10.0/23",
+        "34.157.86.0/24",
+        "34.157.120.0/24",
+        "34.157.123.128/25",
+        "34.157.138.0/23",
+        "34.157.214.0/24",
+        "34.157.248.0/24",
+        "34.158.0.0/21",
+        "34.158.248.0/21",
+        "34.167.0.0/16",
+        "34.177.0.0/19",
+        "34.177.38.0/23",
+        "34.177.56.0/21",
+        "34.177.67.0/24",
+        "34.177.78.128/25",
+        "34.177.124.0/22",
+        "34.177.128.0/17",
+        "34.180.128.0/17",
+        "34.183.10.0/23",
+        "34.183.20.0/25",
+        "34.183.22.0/23",
+        "34.183.30.0/23",
+        "34.183.38.0/23",
+        "34.183.48.0/23",
+        "34.183.62.0/23",
+        "34.183.64.0/23",
+        "34.183.126.0/23",
+        "34.183.134.0/23",
+        "34.183.178.0/23",
+        "34.183.180.0/22",
+        "34.183.184.0/21",
+        "34.183.192.0/18",
+        "34.184.10.0/23",
+        "34.184.20.0/23",
+        "34.184.28.0/23",
+        "34.184.36.0/22",
+        "34.184.60.0/22",
+        "34.184.124.0/23",
+        "34.184.140.0/23",
+        "34.184.177.0/24",
+        "34.184.178.0/23",
+        "34.184.180.0/22",
+        "34.184.184.0/21",
+        "34.184.192.0/18",
+        "34.185.0.0/18",
+        "34.188.0.0/14",
+        "35.187.128.0/20",
+        "35.190.96.0/20",
+        "35.190.240.0/20",
+        "35.191.0.0/16",
+        "35.199.128.0/20",
+        "35.201.32.0/21",
+        "35.201.40.0/24",
+        "35.201.42.0/23",
+        "35.201.44.0/22",
+        "35.201.48.0/20",
+        "35.203.192.0/20",
+        "35.203.208.0/23",
+        "35.203.220.0/22",
+        "35.203.224.0/21",
+        "35.203.240.0/20",
+        "35.206.0.0/21",
+        "35.206.8.0/23",
+        "35.206.12.0/22",
+        "35.206.16.0/20",
+        "35.218.0.0/16",
+        "35.219.192.0/19",
+        "35.220.28.0/23",
+        "35.220.30.0/24",
+        "35.229.0.0/20",
+        "35.230.192.0/19",
+        "35.230.224.0/20",
+        "35.235.128.0/19",
+        "35.235.160.0/21",
+        "35.235.168.0/22",
+        "35.235.176.0/20",
+        "35.235.192.0/20",
+        "35.235.208.0/21",
+        "35.235.224.0/19",
+        "35.242.28.0/23",
+        "35.242.30.0/24",
+        "35.243.16.0/20",
+        "35.243.48.0/21",
+        "64.15.112.0/20",
+        "64.233.160.0/19",
+        "66.102.0.0/20",
+        "66.249.64.0/19",
+        "70.32.128.0/19",
+        "72.14.192.0/18",
+        "74.114.24.0/21",
+        "74.125.0.0/16",
+        "104.154.0.0/20",
+        "104.154.112.0/24",
+        "104.154.122.0/23",
+        "104.154.124.0/22",
+        "104.155.240.0/20",
+        "104.196.64.0/24",
+        "104.196.72.0/21",
+        "104.196.80.0/20",
+        "104.199.64.0/23",
+        "104.199.240.0/23",
+        "104.237.160.0/19",
+        "107.178.192.0/20",
+        "107.178.224.0/20",
+        "108.170.192.0/18",
+        "108.177.0.0/17",
+        "130.211.0.0/22",
+        "136.22.2.0/23",
+        "136.22.4.0/23",
+        "136.22.8.0/21",
+        "136.22.16.0/20",
+        "136.22.160.0/20",
+        "136.22.176.0/21",
+        "136.22.184.0/23",
+        "136.22.186.0/24",
+        "136.23.0.0/18",
+        "136.76.0.0/16",
+        "136.78.0.0/16",
+        "136.120.0.0/22",
+        "136.121.8.0/21",
+        "136.124.0.0/15",
+        "142.250.0.0/15",
+        "146.148.0.0/23",
+        "152.238.0.0/16",
+        "162.120.128.0/17",
+        "172.102.8.0/21",
+        "172.110.32.0/21",
+        "172.217.0.0/16",
+        "172.253.0.0/16",
+        "173.194.0.0/16",
+        "177.176.0.0/16",
+        "177.178.0.0/15",
+        "177.208.0.0/15",
+        "185.150.148.0/22",
+        "186.242.64.0/18",
+        "186.245.0.0/16",
+        "187.78.0.0/17",
+        "187.79.0.0/17",
+        "187.126.128.0/17",
+        "189.24.128.0/17",
+        "189.48.0.0/16",
+        "189.49.128.0/17",
+        "189.70.0.0/15",
+        "189.82.0.0/15",
+        "189.105.128.0/17",
+        "189.106.0.0/15",
+        "191.0.128.0/17",
+        "191.2.0.0/15",
+        "191.40.128.0/17",
+        "191.44.128.0/17",
+        "191.45.128.0/17",
+        "191.46.0.0/15",
+        "191.212.0.0/15",
+        "191.216.128.0/17",
+        "191.218.0.0/17",
+        "191.220.0.0/15",
+        "192.104.160.0/23",
+        "192.178.0.0/15",
+        "193.186.4.0/24",
+        "199.36.154.0/23",
+        "199.36.156.0/24",
+        "199.192.112.0/23",
+        "199.192.114.0/24",
+        "199.223.237.0/24",
+        "199.223.238.0/23",
+        "200.226.0.0/16",
+        "207.223.160.0/20",
+        "208.65.152.0/22",
+        "208.68.108.0/22",
+        "208.81.188.0/22",
+        "208.117.224.0/19",
+        "209.85.128.0/17",
+        "209.107.176.0/20",
+        "216.58.192.0/19",
+        "216.73.80.0/20",
+        "216.239.32.0/19",
+        "216.252.220.0/22",
+        "2001:4860::/32",
+        "2404:6800::/32",
+        "2404:f340::/32",
+        "2600:1900::/34",
+        "2600:1900:4100::/43",
+        "2600:1900:4130::/44",
+        "2600:1900:4190::/44",
+        "2600:1900:41f0::/44",
+        "2600:1900:4200::/41",
+        "2600:1900:42b0::/44",
+        "2600:1900:42d0::/44",
+        "2600:1900:42f0::/44",
+        "2600:1900:4300::/43",
+        "2600:1900:4320::/44",
+        "2600:1900:4330::/46",
+        "2600:1900:4338::/45",
+        "2600:1900:4340::/42",
+        "2600:1900:4380::/41",
+        "2600:1900:4400::/38",
+        "2600:1900:4800::/37",
+        "2600:1900:5000::/38",
+        "2600:1900:5410::/44",
+        "2600:1900:5420::/43",
+        "2600:1900:5440::/42",
+        "2600:1900:5480::/41",
+        "2600:1900:5500::/40",
+        "2600:1900:5600::/39",
+        "2600:1900:5800::/37",
+        "2600:1900:6000::/35",
+        "2600:1900:8010::/44",
+        "2600:1900:8020::/43",
+        "2600:1900:8040::/42",
+        "2600:1900:8080::/41",
+        "2600:1900:8100::/40",
+        "2600:1900:8200::/39",
+        "2600:1900:8400::/38",
+        "2600:1900:8800::/37",
+        "2600:1900:9000::/36",
+        "2600:1900:a000::/35",
+        "2600:1900:c000::/34",
+        "2600:1901:1::/48",
+        "2600:1901:2::/47",
+        "2600:1901:4::/46",
+        "2600:1901:8::/45",
+        "2600:1901:10::/44",
+        "2600:1901:20::/43",
+        "2600:1901:40::/42",
+        "2600:1901:80::/41",
+        "2600:1901:100::/40",
+        "2600:1901:200::/39",
+        "2600:1901:400::/38",
+        "2600:1901:800::/37",
+        "2600:1901:1000::/36",
+        "2600:1901:2000::/35",
+        "2600:1901:4000::/44",
+        "2600:1901:4020::/43",
+        "2600:1901:4040::/42",
+        "2600:1901:4080::/41",
+        "2600:1901:4100::/40",
+        "2600:1901:4200::/39",
+        "2600:1901:4400::/38",
+        "2600:1901:4800::/37",
+        "2600:1901:5000::/36",
+        "2600:1901:6000::/35",
+        "2600:1901:8000::/40",
+        "2600:1901:8190::/44",
+        "2600:1901:81a0::/44",
+        "2600:1901:81d0::/44",
+        "2600:1901:81e0::/44",
+        "2600:1901:8200::/39",
+        "2600:1901:8400::/38",
+        "2600:1901:8800::/37",
+        "2600:1901:9000::/36",
+        "2600:1901:a000::/35",
+        "2600:1901:c000::/34",
+        "2600:1902:240::/44",
+        "2600:1902:2f0::/44",
+        "2600:1902:300::/40",
+        "2600:1902:400::/38",
+        "2600:1902:800::/37",
+        "2600:1902:1000::/36",
+        "2600:1902:2000::/35",
+        "2600:1902:4000::/34",
+        "2600:1902:8000::/33",
+        "2600:1903::/32",
+        "2600:1904::/30",
+        "2605:ef80::/32",
+        "2606:40::/32",
+        "2606:73c0::/32",
+        "2607:1c0:241:40::/60",
+        "2607:1c0:300::/40",
+        "2607:f8b0::/32",
+        "2620:11a:a000::/40",
+        "2620:120:e000::/40",
+        "2800:3f0::/32",
+        "2a00:1450::/32",
+        "2a03:ace0::/32",
+        "2c0f:fb50::/32"
+      ],
+      "endpoints": [
+        {
+          "host": "*.ggpht.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "*.googleapis.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "*.gstatic.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "*.gvt1.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "*.gvt2.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "*.gvt3.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "accounts.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "alt1-mtalk.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "alt2-mtalk.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "alt3-mtalk.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "alt4-mtalk.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "alt5-mtalk.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "alt6-mtalk.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "alt7-mtalk.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "alt8-mtalk.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "android-safebrowsing.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "android.apis.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "android.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "android.googleapis.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "chromiumdash.appspot.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "clients1.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "clients2.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "clients3.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "clients4.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "clients5.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "clients6.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "connectivitycheck.android.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "connectivitycheck.gstatic.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "device-provisioning.googleapis.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "dl-ssl.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "dl.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "fcm-xmpp.googleapis.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230",
+            "5235",
+            "5236"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "fcm.googleapis.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "firebaseinstallations.googleapis.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "firebaselogging.googleapis.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "gcm-http.googleapis.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "gcm-xmpp.googleapis.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230",
+            "5235",
+            "5236"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "google-analytics.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "googleusercontent.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "m.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "mtalk-dev.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "mtalk-staging.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "mtalk.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "mtalk4.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "ota-cache1.googlezip.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "ota-cache3.googlezip.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "ota.googlezip.net",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "pki.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "play.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443",
+            "5228-5230"
+          ],
+          "protocols": [
+            "TCP",
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "safebrowsing.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "time.google.com",
+          "type": "fqdn",
+          "ports": [
+            "123"
+          ],
+          "protocols": [
+            "UDP"
+          ],
+          "source": "google"
+        },
+        {
+          "host": "www.google.com",
+          "type": "fqdn",
+          "ports": [
+            "443"
+          ],
+          "protocols": [
+            "TCP"
+          ],
+          "source": "google"
+        }
+      ],
+      "ip_note": "Google publishes no IP ranges for Android Enterprise or FCM. These are goog.json minus cloud.json: broad, use only where an IP list is the sole option."
+    }
+  }
+}

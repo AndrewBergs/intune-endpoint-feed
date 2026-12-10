@@ -1,0 +1,61 @@
+name: Update endpoint feed
+
+on:
+  schedule:
+    # Daily at 05:17 UTC. Odd minute on purpose: the top of the hour is busy
+    # on GitHub's scheduler and runs start late or get dropped.
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-endpoint-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      # Parser tests run against saved page snapshots, so they catch code
+      # bugs, not page changes. Page changes are caught by the build guard.
+      - name: Test parsers
+        run: python -m unittest discover -s tests -v
+
+      - name: Build feed
+        id: build
+        run: |
+          set +e
+          python scripts/build.py --commit-msg "$RUNNER_TEMP/commit-msg.txt"
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+
+      # Always commit: last-run.txt changes on every run, which keeps the
+      # schedule alive (GitHub disables schedules in public repos after 60
+      # days without repository activity). Kept data from a failing source
+      # is committed too; the next step then fails the job.
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git commit -F "$RUNNER_TEMP/commit-msg.txt"
+          git push
+
+      - name: Fail when a source failed or fell back
+        if: steps.build.outputs.rc != '0'
+        run: |
+          echo "::error::Build reported problems. See output/last-run.txt:"
+          cat output/last-run.txt
+          exit 1

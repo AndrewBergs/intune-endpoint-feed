@@ -1,0 +1,10 @@
+# Manual additions, merged into every output (source "custom" in endpoints.csv).
+# Format: host-or-CIDR[,ports[,protocol[,vendor]]]  (ports and protocols separated by ';')
+# vendor: microsoft, apple or google. Tagged entries also go into that vendor's
+# files (output/<vendor>/); untagged entries only into the combined files.
+# Wildcards are allowed as a leading "*." only.
+
+# Microsoft: named only in prose on the Intune endpoints page
+# ("Intune requires unauthenticated proxy server access to manage.microsoft.com,
+# and graph.microsoft.com").
+graph.microsoft.com,443,TCP,microsoft

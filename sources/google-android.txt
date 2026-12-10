@@ -1,0 +1,58 @@
+# Static fallback for Android Enterprise endpoints.
+# Used only when https://support.google.com/work/android/answer/10513641 cannot be
+# parsed or yields fewer than 25 hosts. Generated from the page's Devices table
+# (page last updated June 16, 2026; snapshot taken 2026-12-10).
+# Format: host,ports,protocol  (ports and protocols separated by ';')
+
+*.ggpht.com,443;5228-5230,TCP;UDP
+*.googleapis.com,443,TCP
+*.gstatic.com,443;5228-5230,TCP;UDP
+*.gvt1.com,443;5228-5230,TCP;UDP
+*.gvt2.com,443;5228-5230,TCP;UDP
+*.gvt3.com,443;5228-5230,TCP;UDP
+accounts.google.com,443,TCP
+alt1-mtalk.google.com,443;5228-5230,TCP
+alt2-mtalk.google.com,443;5228-5230,TCP
+alt3-mtalk.google.com,443;5228-5230,TCP
+alt4-mtalk.google.com,443;5228-5230,TCP
+alt5-mtalk.google.com,443;5228-5230,TCP
+alt6-mtalk.google.com,443;5228-5230,TCP
+alt7-mtalk.google.com,443;5228-5230,TCP
+alt8-mtalk.google.com,443;5228-5230,TCP
+android-safebrowsing.google.com,443,TCP
+android.apis.google.com,443;5228-5230,TCP;UDP
+android.com,443;5228-5230,TCP;UDP
+android.googleapis.com,443;5228-5230,TCP
+chromiumdash.appspot.com,443,TCP
+clients1.google.com,443,TCP
+clients2.google.com,443,TCP
+clients3.google.com,443,TCP
+clients4.google.com,443,TCP
+clients5.google.com,443,TCP
+clients6.google.com,443,TCP
+connectivitycheck.android.com,443,TCP
+connectivitycheck.gstatic.com,443,TCP
+device-provisioning.googleapis.com,443;5228-5230,TCP
+dl-ssl.google.com,443;5228-5230,TCP;UDP
+dl.google.com,443;5228-5230,TCP;UDP
+fcm-xmpp.googleapis.com,443;5228-5230;5235;5236,TCP
+fcm.googleapis.com,443;5228-5230,TCP
+firebaseinstallations.googleapis.com,443;5228-5230,TCP
+firebaselogging.googleapis.com,443,TCP
+gcm-http.googleapis.com,443;5228-5230,TCP
+gcm-xmpp.googleapis.com,443;5228-5230;5235;5236,TCP
+google-analytics.com,443;5228-5230,TCP;UDP
+googleusercontent.com,443;5228-5230,TCP;UDP
+m.google.com,443,TCP
+mtalk-dev.google.com,443;5228-5230,TCP
+mtalk-staging.google.com,443;5228-5230,TCP
+mtalk.google.com,443;5228-5230,TCP
+mtalk4.google.com,443;5228-5230,TCP
+ota-cache1.googlezip.net,443,TCP
+ota-cache3.googlezip.net,443,TCP
+ota.googlezip.net,443,TCP
+pki.google.com,443,TCP
+play.google.com,443;5228-5230,TCP;UDP
+safebrowsing.google.com,443,TCP
+time.google.com,123,UDP
+www.google.com,443,TCP
