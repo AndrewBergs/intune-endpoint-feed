@@ -73,11 +73,14 @@ change. The run time and per-source status are in `last-run.txt`.
 
 - A source that fails to fetch or parse, or returns fewer than 70% of its
   previous entry count, keeps its previous entries. The run then exits
-  non-zero, so GitHub emails the repository owner.
+  non-zero and the failure email goes out (see below).
 - First run minimums: Microsoft 80, Apple 80, Google 25, Google IP 20.
-- Apple: if the page parse finds fewer than 80 hosts, the community list
-  [tuxpeople/url-lists `apple-allow-exact.txt`](https://github.com/tuxpeople/url-lists)
-  is used instead (exact hosts, no wildcards). Reported as a failure.
+- Over-broad or non-public entries are never published, whatever the source
+  says: IPv4 wider than `/8`, IPv6 wider than `/20`, private, reserved or
+  other non-global ranges, and wildcards that cover a whole top-level or
+  public suffix (`*.com`, `*.co.uk`). A vendor entry like that is dropped and
+  the run fails; in `sources/custom-allow.txt` it stops the build.
+- Only the vendors' own pages feed the lists. No third-party list is used.
 - Google: if the page parse finds fewer than 25 hosts, `sources/google-android.txt`
   (snapshot of the Devices table) is used. Reported as a failure.
 - An empty list is never written.
@@ -85,6 +88,36 @@ change. The run time and per-source status are in `last-run.txt`.
   GitHub disables scheduled workflows in public repositories after 60 days
   without activity.
 - Commit messages list added (`+`) and removed (`-`) entries.
+
+## Failure email
+
+The last workflow step emails a notice when any step fails. Settings are
+repository secrets (Settings > Secrets and variables > Actions), so neither
+the SMTP password nor the recipient addresses appear in this public repo:
+
+| Secret | Value |
+|---|---|
+| `SMTP_HOST` | SMTP server, e.g. `smtp.example.com` |
+| `SMTP_PORT` | `465` for implicit TLS, `587` (default) for STARTTLS |
+| `SMTP_USER`, `SMTP_PASSWORD` | SMTP login (leave unset for a relay without auth) |
+| `MAIL_FROM` | Sender address; must be allowed by the SMTP provider's domain (SPF/DMARC) |
+| `MAIL_TO` | Recipients, comma-separated |
+
+Test it: Actions > Update endpoint feed > Run workflow > tick
+"Also send a test email". Without the secrets the step only logs a warning.
+GitHub also emails the account owner about failed scheduled runs.
+
+## Security notes
+
+- These files are allowlists. Anyone who can push to this repository can
+  change what the consuming firewalls allow. Keep two-factor authentication
+  on the owning account, and limit who has write access.
+- Actions are pinned to commit SHAs; the build and email scripts use the
+  Python standard library only, so there are no third-party packages.
+- Some vendor-required wildcards cover domains where anyone can host content,
+  e.g. `*.googleapis.com` (includes `storage.googleapis.com`),
+  `*.webpubsub.azure.com`, `*.powershellgallery.com`. Apply the lists to
+  managed-device network segments, not as a general internet allowlist.
 
 ## Consuming the lists in a Cisco estate
 

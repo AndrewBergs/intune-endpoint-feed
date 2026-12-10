@@ -32,7 +32,6 @@ ROOT = Path(__file__).resolve().parent.parent
 URLS = {
     "microsoft": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
     "apple": "https://support.apple.com/en-us/101555",
-    "apple_fallback": "https://raw.githubusercontent.com/tuxpeople/url-lists/main/pihole/apple-allow-exact.txt",
     "google": "https://support.google.com/work/android/answer/10513641?hl=en",
     "goog_json": "https://www.gstatic.com/ipranges/goog.json",
     "cloud_json": "https://www.gstatic.com/ipranges/cloud.json",
@@ -51,9 +50,19 @@ FIXTURES = {
 GUARD_RATIO = 0.70
 # Absolute minimums, used on the first run and as a floor afterwards.
 MINIMUM = {"microsoft": 80, "apple": 80, "google": 25, "google-ip": 20}
-# Below these, the page parse is treated as broken and the fallback is used.
-APPLE_FALLBACK_BELOW = 80
+# Below this, the Google page parse is treated as broken and the static list
+# in sources/google-android.txt is used. Apple has no fallback: a broken Apple
+# parse keeps the previous Apple data (no third-party list feeds the allowlist).
 GOOGLE_FALLBACK_BELOW = 25
+
+# Allowlist safety: entries broader than this are never published, whatever
+# the source says. IPv4 /8 is the widest real entry (Apple 17.0.0.0/8).
+MIN_PREFIX = {4: 8, 6: 20}
+# Multi-label public suffixes: a wildcard directly under one is too broad.
+PUBLIC_SUFFIXES = {
+    "co.uk", "org.uk", "com.au", "net.au", "com.cn", "net.cn", "co.jp", "com.br",
+    "co.in", "co.nz", "com.mx", "com.tr", "co.za", "com.sg", "com.hk", "com.tw",
+}
 
 VENDORS = ("microsoft", "apple", "google")
 SOURCE_URLS = {
@@ -135,6 +144,27 @@ def normalize(token: str, tlds: set[str] | None = None):
     if tlds is not None and t.rsplit(".", 1)[-1] not in tlds:
         return None
     return ("host", t)
+
+
+def too_broad(entry: str) -> str | None:
+    """Reason an entry must not go into an allowlist, or None if it is fine.
+
+    Blocks catch-all or non-public entries that a changed or tampered source
+    page could introduce: 0.0.0.0/0, 10.0.0.0/8, "*.com", "*.co.uk", "x*.com"."""
+    try:
+        net = ipaddress.ip_network(entry, strict=False)
+    except ValueError:
+        net = None
+    if net is not None:
+        if net.prefixlen < MIN_PREFIX[net.version]:
+            return f"prefix wider than /{MIN_PREFIX[net.version]}"
+        if not net.is_global:
+            return "not a public address range"
+        return None
+    domain = to_domain(entry)
+    if domain.count(".") < 1 or domain in PUBLIC_SUFFIXES:
+        return "wildcard covers a whole top-level or public suffix"
+    return None
 
 
 def tokens(text: str) -> list[str]:
@@ -384,16 +414,6 @@ def parse_apple_ips(page: str) -> list[str]:
     return found
 
 
-def parse_apple_fallback(text: str) -> Records:
-    rec = Records("apple")
-    for line in text.splitlines():
-        line = line.split("#", 1)[0].strip()
-        n = normalize(line) if line else None
-        if n and n[0] == "host":
-            rec.add(n[1])
-    return rec
-
-
 # --------------------------------------------------------------------------
 # Google / Android Enterprise
 # --------------------------------------------------------------------------
@@ -437,6 +457,9 @@ def parse_static_list(text: str, source: str) -> Records:
         n = normalize(parts[0])
         if not n:
             raise ValueError(f"{source}: invalid entry {parts[0]!r}")
+        reason = too_broad(str(n[1]))
+        if reason:
+            raise ValueError(f"{source}: refused {parts[0]!r}: {reason}")
         ports = {p for p in parts[1].split(";") if p} if len(parts) > 1 else set()
         protos = {p.upper() for p in parts[2].split(";") if p} if len(parts) > 2 else set()
         rec.add(str(n[1]), ports, protos)
@@ -590,6 +613,11 @@ def build(out: Path, fetch, sources_dir: Path, log=print, now=None) -> tuple[int
         prev_rows = prev.get(name, [])
         try:
             rec = produce()
+            for entry in list(rec.items):
+                reason = too_broad(entry)
+                if reason:
+                    del rec.items[entry]
+                    notes.append(f"{name}: dropped {entry!r}: {reason}")
             rows = rec.rows()
             issue = guard(name, len(rows), len(prev_rows))
         except Exception as exc:  # noqa: BLE001
@@ -612,10 +640,6 @@ def build(out: Path, fetch, sources_dir: Path, log=print, now=None) -> tuple[int
         if not any(i.startswith("17.") for i in ips):
             notes.append("apple: IP ranges not found on page, used built-in list")
             ips = APPLE_IPS_DEFAULT
-        if len(rec) < APPLE_FALLBACK_BELOW:
-            notes.append(f"apple: page parse gave {len(rec)} hosts, used community fallback list")
-            rec = parse_apple_fallback(fetch("apple_fallback"))
-            status["apple"] = f"FALLBACK ({len(rec)})"
         for ip in ips:
             rec.add(ip)
         return rec
@@ -651,7 +675,13 @@ def build(out: Path, fetch, sources_dir: Path, log=print, now=None) -> tuple[int
     # Google IP ranges are kept outside endpoints.csv (separate file).
     old_gip = read_lines(out / "google" / "ip.txt")
     try:
-        gip = [str(n) for n in google_ip_ranges(fetch("goog_json"), fetch("cloud_json"))]
+        gip = []
+        for n in google_ip_ranges(fetch("goog_json"), fetch("cloud_json")):
+            reason = too_broad(str(n))
+            if reason:
+                notes.append(f"google-ip: dropped {n}: {reason}")
+            else:
+                gip.append(str(n))
         issue = guard("google-ip", len(gip), len(old_gip))
     except Exception as exc:  # noqa: BLE001
         gip, issue = [], f"google-ip: {type(exc).__name__}: {exc}"

@@ -6,6 +6,11 @@ on:
     # on GitHub's scheduler and runs start late or get dropped.
     - cron: "17 5 * * *"
   workflow_dispatch:
+    inputs:
+      test_email:
+        description: "Also send a test email (the build runs normally)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -16,25 +21,23 @@ concurrency:
 
 jobs:
   update:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v5
-
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
+      # Pinned to a commit: a tag can be moved to other code, a commit cannot.
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
 
       # Parser tests run against saved page snapshots, so they catch code
       # bugs, not page changes. Page changes are caught by the build guard.
+      # Runner's own Python 3.12; the scripts use the standard library only.
       - name: Test parsers
-        run: python -m unittest discover -s tests -v
+        run: python3 -m unittest discover -s tests -v
 
       - name: Build feed
         id: build
         run: |
           set +e
-          python scripts/build.py --commit-msg "$RUNNER_TEMP/commit-msg.txt"
+          python3 scripts/build.py --commit-msg "$RUNNER_TEMP/commit-msg.txt"
           echo "rc=$?" >> "$GITHUB_OUTPUT"
 
       # Always commit: last-run.txt changes on every run, which keeps the
@@ -59,3 +62,18 @@ jobs:
           echo "::error::Build reported problems. See output/last-run.txt:"
           cat output/last-run.txt
           exit 1
+
+      # Runs when any step above failed, or on a manual run with test_email.
+      # Recipients and SMTP settings are repository secrets, never in this file.
+      - name: Email on failure
+        if: failure() || inputs.test_email
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          TEST_EMAIL: ${{ inputs.test_email }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python3 scripts/notify.py

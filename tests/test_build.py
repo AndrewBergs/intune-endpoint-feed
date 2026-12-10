@@ -91,6 +91,36 @@ class TestNormalize(unittest.TestCase):
         self.assertEqual(build.parse_ports("UDP/123"), ({"UDP"}, {"123"}))
 
 
+class TestTooBroad(unittest.TestCase):
+    def test_refused(self):
+        for e in ("0.0.0.0/0", "10.0.0.0/8", "192.168.1.0/24", "16.0.0.0/7", "::/0",
+                  "2000::/3", "fd00::/8", "*.com", "*.*.com", "x*.com", "*.co.uk"):
+            self.assertIsNotNone(build.too_broad(e), e)
+
+    def test_kept(self):
+        for e in ("17.0.0.0/8", "2620:149::/32", "13.107.219.0/24", "*.manage.microsoft.com",
+                  "*.icloud.com.cn", "aka.ms", "macsidecar*.manage.microsoft.com"):
+            self.assertIsNone(build.too_broad(e), e)
+
+    def test_custom_list_refuses_broad(self):
+        with self.assertRaises(ValueError):
+            build.parse_static_list("*.com\n", "custom")
+
+    def test_vendor_source_drops_and_reports(self):
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            page = read("microsoft.html").replace(
+                "<code>*.manage.microsoft.com</code>", "<code>*.manage.microsoft.com</code><br><code>0.0.0.0/0</code>", 1)
+            fetch = build.make_fetcher(FIX)
+            rc, msg = build.build(tmp, lambda k: page if k == "microsoft" else fetch(k),
+                                  ROOT / "sources", log=QUIET)
+            self.assertEqual(rc, 1)
+            self.assertNotIn("0.0.0.0/0", build.read_lines(tmp / "ip.txt"))
+            self.assertIn("0.0.0.0/0", msg)
+        finally:
+            shutil.rmtree(tmp)
+
+
 class TestMicrosoft(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -127,7 +157,7 @@ class TestApple(unittest.TestCase):
         cls.rec = build.parse_apple(read("apple.html"), QUIET)
 
     def test_count(self):
-        self.assertGreaterEqual(len(self.rec), build.APPLE_FALLBACK_BELOW)
+        self.assertGreaterEqual(len(self.rec), build.MINIMUM["apple"])
 
     def test_key_hosts(self):
         for h in ("*.push.apple.com", "mdmenrollment.apple.com", "deviceenrollment.apple.com",
@@ -245,8 +275,6 @@ class TestBuild(unittest.TestCase):
 
         def broken(key):
             if key == "apple":
-                raise RuntimeError("HTTP 503")
-            if key == "apple_fallback":
                 raise RuntimeError("HTTP 503")
             return self.fetch(key)
 
