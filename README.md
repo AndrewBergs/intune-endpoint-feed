@@ -170,6 +170,9 @@ Standard library only, Python 3.10 or later.
 
 1. Refresh the snapshot, for example:
    `curl -sSL -A "Mozilla/5.0" -o tests/fixtures/microsoft.html https://learn.microsoft.com/en-us/intune/fundamentals/endpoints`
-2. Run the tests. Failing residual checks list exactly which entries appeared or disappeared.
-3. Check those entries on the page, then update the expected sets in `tests/test_build.py`.
-4. For Google, regenerate `sources/google-android.txt` from the new snapshot.
+2. Redact the vendors' embedded browser API keys (the Google page has some):
+   `python3 -c "import re,sys;p=sys.argv[1];s=open(p).read();open(p,'w').write(re.sub(r'AIza[0-9A-Za-z_-]{35}','REDACTED_GOOGLE_PAGE_KEY',s))" tests/fixtures/google.html`
+   A test fails if any key is left.
+3. Run the tests. Failing residual checks list exactly which entries appeared or disappeared.
+4. Check those entries on the page, then update the expected sets in `tests/test_build.py`.
+5. For Google, regenerate `sources/google-android.txt` from the new snapshot.

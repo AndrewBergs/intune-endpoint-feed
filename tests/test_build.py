@@ -54,6 +54,18 @@ MS_TABLE_ONLY_HOSTS = {
 MS_TABLE_ONLY_IPS = {"172.208.170.0/25", "74.241.231.0/25", "74.242.184.128/25"}
 
 
+class TestFixturesClean(unittest.TestCase):
+    """Saved vendor pages carry the vendors' own browser API keys in their
+    JavaScript. They must be redacted before commit (see README), or GitHub
+    secret scanning raises alerts on this public repository."""
+
+    def test_no_api_keys(self):
+        import re
+        pattern = re.compile(r"AIza[0-9A-Za-z_-]{35}|AKIA[0-9A-Z]{16}|gh[pousr]_[0-9A-Za-z]{36}")
+        for f in FIX.iterdir():
+            self.assertIsNone(pattern.search(f.read_text(encoding="utf-8")), f.name)
+
+
 class TestNormalize(unittest.TestCase):
     def n(self, tok, tlds=None):
         r = build.normalize(tok, tlds)
